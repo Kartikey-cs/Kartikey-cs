@@ -132,11 +132,11 @@ Everyone who visits moves the same dot. Click an arrow, press **Create** on the 
 </p>
 
 <!-- MAZE:START -->
-**Moves this maze:** 0 &nbsp;·&nbsp; **Mazes escaped:** 0 &nbsp;·&nbsp; **Top movers:** —
+**Moves this maze:** 1 &nbsp;·&nbsp; **Mazes escaped:** 0 &nbsp;·&nbsp; **Top movers:** [@Kartikey-cs](https://github.com/Kartikey-cs) (1)
 
 | Player | Move | Result |
 |:--|:--|:--|
-| _nobody yet, be the first!_ | | |
+| [@Kartikey-cs](https://github.com/Kartikey-cs) | right | moved |
 <!-- MAZE:END -->
 
 ### raylib-test &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/raylib-test)

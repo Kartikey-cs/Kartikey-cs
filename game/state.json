@@ -1,10 +1,18 @@
 {
   "seed": 2026,
   "solved": 0,
-  "recent": [],
-  "contributors": {},
+  "recent": [
+    {
+      "user": "Kartikey-cs",
+      "dir": "right",
+      "result": "moved"
+    }
+  ],
+  "contributors": {
+    "Kartikey-cs": 1
+  },
   "pos": [
-    0,
+    1,
     0
   ],
   "prev": [
@@ -15,7 +23,11 @@
     [
       0,
       0
+    ],
+    [
+      1,
+      0
     ]
   ],
-  "moves": 0
+  "moves": 1
 }
