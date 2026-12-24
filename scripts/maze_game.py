@@ -5,8 +5,10 @@ maze-game workflow runs:
 
     python scripts/maze_game.py move      # reads ISSUE_TITLE and ISSUE_USER from env
 
-which moves the player, redraws game/board.svg, refreshes the README section
-between the MAZE markers and writes the bot's reply to game/reply.md.
+which moves the player, redraws the board as game/board-<version>.svg, points
+the README at it, refreshes the section between the MAZE markers and writes the
+bot's reply to game/reply.md. A new file name per move means GitHub's 5-minute
+image cache can never show a stale board.
 
 Other commands:
     python scripts/maze_game.py init      # start fresh (wipes progress)
@@ -24,7 +26,7 @@ from mazelib import DIRS, Maze
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "game" / "state.json"
-BOARD = ROOT / "game" / "board.svg"
+GAME = ROOT / "game"
 REPLY = ROOT / "game" / "reply.md"
 README = ROOT / "README.md"
 REPO = "Kartikey-cs/Kartikey-cs"
@@ -35,6 +37,11 @@ START_MARK, END_MARK = "<!-- MAZE:START -->", "<!-- MAZE:END -->"
 TITLE_RE = re.compile(r"^maze\|(up|down|left|right)$")
 USER_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$")  # GitHub login rules
 FONT = "Segoe UI, Ubuntu, Helvetica, Arial, sans-serif"
+BOARD_SRC = re.compile(r'src="game/board(?:-\d+)?\.svg"')
+
+
+def plural(n: int, word: str) -> str:
+    return f"{n} {word}{'' if n == 1 else 's'}"
 
 
 def new_round(state: dict) -> None:
@@ -59,6 +66,7 @@ def maze_for(state: dict) -> Maze:
 # ----------------------------------------------------------------- moves
 def move(state: dict, direction: str, user: str) -> str:
     """Apply one move; return the markdown reply for the issue."""
+    state["version"] = state.get("version", 0) + 1
     maze = maze_for(state)
     x, y = state["pos"]
     dx, dy = DIRS[direction]
@@ -103,7 +111,8 @@ def board_svg(state: dict) -> str:
            f'<text x="{PAD}" y="32" font-family="{FONT}" font-size="19" font-weight="700" fill="#4FD1C5">'
            f'Community maze #{state["solved"] + 1}</text>',
            f'<text x="{PAD}" y="50" font-family="{FONT}" font-size="12.5" fill="#8b949e">'
-           f'{state["moves"]} moves so far · {state["solved"]} mazes escaped · get the dot to the green exit</text>']
+           f'{plural(state["moves"], "move")} so far · {plural(state["solved"], "maze")} escaped · '
+           f'get the dot to the green exit</text>']
 
     for c in state["trail"][:-1]:
         x, y = c
@@ -122,7 +131,7 @@ def board_svg(state: dict) -> str:
     px, py = centre(state["pos"])
     qx, qy = centre(state["prev"])
     out.append(f'<g><animateTransform attributeName="transform" type="translate" '
-               f'from="{qx - px} {qy - py}" to="0 0" dur="0.6s" begin="0.3s" fill="freeze"/>'
+               f'values="{qx - px} {qy - py};{qx - px} {qy - py};0 0" keyTimes="0;0.33;1" dur="0.9s" fill="freeze"/>'
                f'<circle cx="{px}" cy="{py}" r="11" fill="none" stroke="#4FD1C5" stroke-width="2">'
                f'<animate attributeName="r" values="10;15;10" dur="1.2s" repeatCount="indefinite"/>'
                f'<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></circle>'
@@ -144,8 +153,15 @@ def readme_block(state: dict) -> str:
 
 
 def render(state: dict) -> None:
-    BOARD.write_text(board_svg(state), encoding="utf-8")
+    name = f"board-{state.get('version', 0)}.svg"
+    for old in GAME.glob("board*.svg"):
+        if old.name != name:
+            old.unlink()
+    (GAME / name).write_text(board_svg(state), encoding="utf-8")
     text = README.read_text(encoding="utf-8")
+    text, found = BOARD_SRC.subn(f'src="game/{name}"', text)
+    if not found:
+        sys.exit("README has no <img src=\"game/board....svg\"> to update")
     pattern = re.compile(re.escape(START_MARK) + r".*?" + re.escape(END_MARK), re.S)
     if not pattern.search(text):
         sys.exit("README is missing the MAZE:START / MAZE:END markers")
@@ -156,7 +172,7 @@ def render(state: dict) -> None:
 def main() -> None:
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "init":
-        state = {"seed": 2026, "solved": 0, "recent": [], "contributors": {}}
+        state = {"seed": 2026, "solved": 0, "version": 0, "recent": [], "contributors": {}}
         new_round(state)
         save(state)
         render(state)
