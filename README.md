@@ -118,7 +118,7 @@ The four solvers racing on one maze (same colours as in the game). Click a card 
 Everyone who visits moves the same dot. Click an arrow, press **Create** on the issue that opens, and a bot makes the move and updates this page.
 
 <p align="center">
-  <img src="game/board.svg" alt="Community maze board" width="380"/>
+  <img src="game/board-1.svg" alt="Community maze board" width="380"/>
 </p>
 
 <p align="center">
@@ -132,10 +132,11 @@ Everyone who visits moves the same dot. Click an arrow, press **Create** on the 
 </p>
 
 <!-- MAZE:START -->
-**Moves this maze:** 1 &nbsp;·&nbsp; **Mazes escaped:** 0 &nbsp;·&nbsp; **Top movers:** [@Kartikey-cs](https://github.com/Kartikey-cs) (1)
+**Moves this maze:** 2 &nbsp;·&nbsp; **Mazes escaped:** 0 &nbsp;·&nbsp; **Top movers:** [@Kartikey-cs](https://github.com/Kartikey-cs) (2)
 
 | Player | Move | Result |
 |:--|:--|:--|
+| [@Kartikey-cs](https://github.com/Kartikey-cs) | left | moved |
 | [@Kartikey-cs](https://github.com/Kartikey-cs) | right | moved |
 <!-- MAZE:END -->
 

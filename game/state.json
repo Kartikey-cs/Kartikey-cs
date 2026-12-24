@@ -4,19 +4,24 @@
   "recent": [
     {
       "user": "Kartikey-cs",
+      "dir": "left",
+      "result": "moved"
+    },
+    {
+      "user": "Kartikey-cs",
       "dir": "right",
       "result": "moved"
     }
   ],
   "contributors": {
-    "Kartikey-cs": 1
+    "Kartikey-cs": 2
   },
   "pos": [
-    1,
+    0,
     0
   ],
   "prev": [
-    0,
+    1,
     0
   ],
   "trail": [
@@ -27,7 +32,12 @@
     [
       1,
       0
+    ],
+    [
+      0,
+      0
     ]
   ],
-  "moves": 1
+  "moves": 2,
+  "version": 1
 }
