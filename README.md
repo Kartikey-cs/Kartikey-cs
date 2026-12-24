@@ -20,40 +20,21 @@
 ## About me
 
 ```c
-struct Developer kartikey = {
-    .name      = "Kartikey Panwar",
-    .languages = { "C", "C++", "Python" },
-    .into      = { "graphs", "game dev (raylib)", "classical ML" },
-    .status    = "Building things, hopefully 🤞",
-    .fallback  = "If not, slide into my DMs and remind me."
-};
+struct Dev kartikey = { .langs  = { "C", "C++", "Python" },
+                        .into   = { "graphs", "raylib", "classical ML" },
+                        .status = "Building things, hopefully 🤞" };
 ```
 
-## Toolbox
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,sklearn,git,github,vscode,linux&perline=8" alt="C, C++, Python, scikit-learn, Git, GitHub, VS Code, Linux"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/pandas-data-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
-  <img src="https://img.shields.io/badge/scikit--learn-models-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/XGBoost-boosting-0F6CBD?style=flat-square" alt="XGBoost"/>
-  <img src="https://img.shields.io/badge/LightGBM-boosting-9ACD32?style=flat-square" alt="LightGBM"/>
-  <img src="https://img.shields.io/badge/CatBoost-boosting-FFCC00?style=flat-square" alt="CatBoost"/>
-  <img src="https://img.shields.io/badge/Optuna-tuning-3B82F6?style=flat-square" alt="Optuna"/>
-  <img src="https://img.shields.io/badge/Jupyter-notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/raylib-graphics-black?style=flat-square" alt="raylib"/>
-  <img src="https://img.shields.io/badge/Make-build-427819?style=flat-square&logo=gnu&logoColor=white" alt="Make"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,sklearn,git,github,vscode,linux&perline=8" alt="C, C++, Python, scikit-learn, Git, GitHub, VS Code, Linux"/>
+  <br/><sub>also: pandas · XGBoost · LightGBM · CatBoost · Optuna · Jupyter · raylib · Make</sub>
 </p>
 
 ## Projects
 
 ### Smartphone Overheating Classifier &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/ai-ml-pbl)
 
-Predicts whether a phone is overheating from the telemetry it reports about itself (memory, battery, screen, Wi-Fi, usage), without reading its temperature sensor. We trained and compared six models on the public [GreenHub Farmer dataset](https://www.kaggle.com/datasets/hmatalonga/greenhub-farmer). Team project with Mohit Singh Bhandari and Vivek Goswami.
+Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-Fi, usage) without reading the temperature sensor. Six models compared on the [GreenHub Farmer dataset](https://www.kaggle.com/datasets/hmatalonga/greenhub-farmer). Team project with Mohit Singh Bhandari and Vivek Goswami.
 
 <p align="center">
   <img src="https://img.shields.io/badge/best%20F1-0.804-4FD1C5?style=for-the-badge" alt="Best F1 0.804"/>
@@ -70,14 +51,15 @@ Predicts whether a phone is overheating from the telemetry it reports about itse
   <a href="https://github.com/Kartikey-cs/ai-ml-pbl/blob/main/model_selection.py"><img src="assets/ml-leaderboard.svg" width="100%" alt="F1 per model before and after Optuna tuning: XGBoost best at 0.804"/></a>
 </p>
 
+<details>
+<summary><b>More results</b>: confusion matrix, feature selection, full table</summary>
+<br/>
+
 <p align="center">
   <a href="https://github.com/Kartikey-cs/ai-ml-pbl/blob/main/model_predictions_tuned.csv"><img src="assets/ml-confusion.svg" width="49%" alt="Confusion matrix of tuned XGBoost: 14,182 caught, 1,194 missed, 5,735 false alarms, 122,217 correctly normal"/></a>
   <a href="https://github.com/Kartikey-cs/ai-ml-pbl/blob/main/feature_frequency_dict.json"><img src="assets/ml-features.svg" width="49%" alt="How often each feature was selected; top 7 used for inference"/></a>
 </p>
 
-<details>
-<summary><b>Full results table</b></summary>
-<br/>
 
 <!-- ML:TABLE:START -->
 | Model | F1 (default → tuned) | Precision | Recall | ROC-AUC | Accuracy |
@@ -96,29 +78,21 @@ Predicts whether a phone is overheating from the telemetry it reports about itse
 
 ### MazeQuest &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/maze)
 
-A maze game in C and C++. Mazes are generated with a DFS backtracker in C, stored as an adjacency-list graph and checked with BFS and DFS, all on hand-written data structures (queue, stack, min-heap). The game layer is C++ with raylib. Players sign up (salted SHA-256), earn an Elo-style rating, and can compare BFS, DFS, Dijkstra and A\* on the same maze. A small trained model predicts maze difficulty, and an adaptive mode picks a winnable maze that suits your rating.
+A maze game in C and C++ (raylib). Mazes come from a DFS backtracker, live in an adjacency-list graph on hand-written queue/stack/min-heap structures, and are checked with BFS and DFS. Players get Elo-style ratings, an adaptive mode picks mazes that suit them, and you can race BFS, DFS, Dijkstra and A\* on the same maze:
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C-core%20logic-555555?style=flat-square&logo=c" alt="C"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-game%20layer-00599C?style=flat-square&logo=cplusplus" alt="C++"/>
-  <img src="https://img.shields.io/badge/raylib-UI-black?style=flat-square" alt="raylib"/>
-</p>
-
-The four solvers racing on one maze (same colours as in the game). Click a card for the solver source.
-
-<p align="center">
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-bfs.svg" width="48%" alt="BFS solving the maze: explores 153 cells, finds a 38-step path"/></a>
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-dfs.svg" width="48%" alt="DFS solving the maze: explores 135 cells, finds a 104-step path"/></a>
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-dijkstra.svg" width="48%" alt="Dijkstra solving the maze: explores 153 cells, finds a 38-step path"/></a>
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-astar.svg" width="48%" alt="A* solving the maze: explores 90 cells, finds a 38-step path"/></a>
+  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-bfs.svg" width="24%" alt="BFS solving the maze: explores 153 cells, finds a 38-step path"/></a>
+  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-dfs.svg" width="24%" alt="DFS solving the maze: explores 135 cells, finds a 104-step path"/></a>
+  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-dijkstra.svg" width="24%" alt="Dijkstra solving the maze: explores 153 cells, finds a 38-step path"/></a>
+  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-astar.svg" width="24%" alt="A* solving the maze: explores 90 cells, finds a 38-step path"/></a>
 </p>
 
 #### Play the community maze
 
-Everyone who visits moves the same dot. Click an arrow, press **Create** on the issue that opens, and a bot makes the move and updates this page.
+Everyone moves the same dot: click an arrow, press **Create** on the issue, and a bot moves it.
 
 <p align="center">
-  <img src="game/board-1.svg" alt="Community maze board" width="380"/>
+  <img src="game/board-1.svg" alt="Community maze board" width="300"/>
 </p>
 
 <p align="center">
@@ -132,19 +106,14 @@ Everyone who visits moves the same dot. Click an arrow, press **Create** on the 
 </p>
 
 <!-- MAZE:START -->
-**Moves this maze:** 2 &nbsp;·&nbsp; **Mazes escaped:** 0 &nbsp;·&nbsp; **Top movers:** [@Kartikey-cs](https://github.com/Kartikey-cs) (2)
-
-| Player | Move | Result |
-|:--|:--|:--|
-| [@Kartikey-cs](https://github.com/Kartikey-cs) | left | moved |
-| [@Kartikey-cs](https://github.com/Kartikey-cs) | right | moved |
+<p align="center"><sub>last: <a href="https://github.com/Kartikey-cs">@Kartikey-cs</a> left (moved) &nbsp;·&nbsp; top movers: <a href="https://github.com/Kartikey-cs">@Kartikey-cs</a> 2</sub></p>
 <!-- MAZE:END -->
 
 ### raylib-test &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/raylib-test)
 
 My sandbox fork of [raylib](https://github.com/raysan5/raylib), the C game-programming library behind MazeQuest's graphics.
 
-## GitHub stats
+## Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kartikey-cs&show_icons=true&theme=transparent&hide_border=true&title_color=4FD1C5&icon_color=4FD1C5&text_color=8b949e&count_private=true" alt="GitHub stats"/>
@@ -152,7 +121,7 @@ My sandbox fork of [raylib](https://github.com/raysan5/raylib), the C game-progr
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kartikey-cs&theme=transparent&hide_border=true&ring=4FD1C5&fire=F59E0B&currStreakLabel=4FD1C5&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e" alt="Contribution streak"/>
+  <a href="https://leetcode.com/u/kartikey_cs/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode stats for kartikey_cs: problems solved by difficulty, languages and a year of activity"/></a>
 </p>
 
 <p align="center">
@@ -167,6 +136,7 @@ My sandbox fork of [raylib](https://github.com/raysan5/raylib), the C game-progr
 
 <p>
   <a href="https://github.com/Kartikey-cs"><img src="https://img.shields.io/badge/GitHub-Kartikey--cs-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="https://leetcode.com/u/kartikey_cs/"><img src="https://img.shields.io/badge/LeetCode-kartikey__cs-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <!-- Add more once you want them public, e.g.:
   <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   -->

@@ -1,0 +1,427 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="312" viewBox="0 0 880 312" role="img" aria-label="LeetCode stats for kartikey_cs: 279 problems solved">
+<title>LeetCode: 279 solved (108 easy, 131 medium, 40 hard)</title>
+<defs><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#4FD1C5" stop-opacity="0"/><stop offset=".5" stop-color="#4FD1C5" stop-opacity=".25"/><stop offset="1" stop-color="#4FD1C5" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="878" height="310" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<circle cx="32" cy="31" r="6" fill="#FFA116"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="46" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFA116" text-anchor="start">LeetCode</text>
+<text x="132" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="start">· kartikey_cs</text>
+<text x="856" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">rank #594,641</text>
+<circle cx="84" cy="118" r="44" fill="none" stroke="#21262d" stroke-width="10"/>
+<circle cx="84" cy="118" r="44" fill="none" stroke="#00B8A3" stroke-width="10" stroke-dasharray="107.02 276.46" stroke-dashoffset="-0.00" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.1000;0.3000" dur="2s" fill="freeze"/></circle>
+<circle cx="84" cy="118" r="44" fill="none" stroke="#FFC01E" stroke-width="10" stroke-dasharray="129.81 276.46" stroke-dashoffset="-107.02" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.2750;0.4750" dur="2s" fill="freeze"/></circle>
+<circle cx="84" cy="118" r="44" fill="none" stroke="#FF375F" stroke-width="10" stroke-dasharray="39.64 276.46" stroke-dashoffset="-236.82" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4500;0.6500" dur="2s" fill="freeze"/></circle>
+<text x="84" y="123" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">279</text>
+<text x="84" y="140" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="middle">solved</text>
+<text x="84" y="184" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="middle">of 4,152</text>
+<text x="168" y="82" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#00B8A3" text-anchor="start">Easy</text>
+<text x="458" y="82" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#c9d1d9" text-anchor="end">108 / 982</text>
+<rect x="168" y="89" width="290" height="6" rx="3" fill="#21262d"/>
+<rect x="168" y="89" width="31.9" height="6" rx="3" fill="#00B8A3"><animate attributeName="width" values="0;0;31.9" keyTimes="0.0000;0.0909;0.5455" dur="2.2s" fill="freeze"/></rect>
+<text x="168" y="120" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFC01E" text-anchor="start">Medium</text>
+<text x="458" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#c9d1d9" text-anchor="end">131 / 2,166</text>
+<rect x="168" y="127" width="290" height="6" rx="3" fill="#21262d"/>
+<rect x="168" y="127" width="17.5" height="6" rx="3" fill="#FFC01E"><animate attributeName="width" values="0;0;17.5" keyTimes="0.0000;0.2045;0.6591" dur="2.2s" fill="freeze"/></rect>
+<text x="168" y="158" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FF375F" text-anchor="start">Hard</text>
+<text x="458" y="158" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#c9d1d9" text-anchor="end">40 / 1,004</text>
+<rect x="168" y="165" width="290" height="6" rx="3" fill="#21262d"/>
+<rect x="168" y="165" width="11.6" height="6" rx="3" fill="#FF375F"><animate attributeName="width" values="0;0;11.6" keyTimes="0.0000;0.3182;0.7727" dur="2.2s" fill="freeze"/></rect>
+<text x="510" y="80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="700" fill="#c9d1d9" text-anchor="start">C</text>
+<rect x="590" y="71" width="232.0" height="10" rx="3" fill="#4FD1C5"><animate attributeName="width" values="0;0;232.0" keyTimes="0.0000;0.1500;0.5500" dur="2s" fill="freeze"/></rect>
+<text x="828.0" y="80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">236</text>
+<text x="510" y="106" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">C++</text>
+<rect x="590" y="97" width="40.3" height="10" rx="3" fill="#2c6f69"><animate attributeName="width" values="0;0;40.3" keyTimes="0.0000;0.2250;0.6250" dur="2s" fill="freeze"/></rect>
+<text x="636.3050847457628" y="106" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">41</text>
+<text x="510" y="132" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">Go</text>
+<rect x="590" y="123" width="3.0" height="10" rx="3" fill="#2c6f69"><animate attributeName="width" values="0;0;3.0" keyTimes="0.0000;0.3000;0.7000" dur="2s" fill="freeze"/></rect>
+<text x="599" y="132" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">2</text>
+<text x="510" y="158" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">Python3</text>
+<rect x="590" y="149" width="3.0" height="10" rx="3" fill="#2c6f69"><animate attributeName="width" values="0;0;3.0" keyTimes="0.0000;0.3750;0.7750" dur="2s" fill="freeze"/></rect>
+<text x="599" y="158" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">1</text>
+<rect x="24.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>21 Dec 2025: 0 submissions</title></rect>
+<rect x="24.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>22 Dec 2025: 0 submissions</title></rect>
+<rect x="24.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>23 Dec 2025: 0 submissions</title></rect>
+<rect x="24.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>24 Dec 2025: 0 submissions</title></rect>
+<rect x="24.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>25 Dec 2025: 0 submissions</title></rect>
+<rect x="24.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>26 Dec 2025: 0 submissions</title></rect>
+<rect x="24.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>27 Dec 2025: 0 submissions</title></rect>
+<rect x="35.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>28 Dec 2025: 0 submissions</title></rect>
+<rect x="35.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>29 Dec 2025: 0 submissions</title></rect>
+<rect x="35.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>30 Dec 2025: 0 submissions</title></rect>
+<rect x="35.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>31 Dec 2025: 0 submissions</title></rect>
+<rect x="35.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>01 Jan 2026: 0 submissions</title></rect>
+<rect x="35.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>02 Jan 2026: 0 submissions</title></rect>
+<rect x="35.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>03 Jan 2026: 0 submissions</title></rect>
+<text x="46.4" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Jan</text>
+<rect x="46.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>04 Jan 2026: 0 submissions</title></rect>
+<rect x="46.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>05 Jan 2026: 0 submissions</title></rect>
+<rect x="46.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>06 Jan 2026: 0 submissions</title></rect>
+<rect x="46.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>07 Jan 2026: 0 submissions</title></rect>
+<rect x="46.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>08 Jan 2026: 0 submissions</title></rect>
+<rect x="46.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>09 Jan 2026: 0 submissions</title></rect>
+<rect x="46.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>10 Jan 2026: 0 submissions</title></rect>
+<rect x="57.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>11 Jan 2026: 0 submissions</title></rect>
+<rect x="57.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>12 Jan 2026: 0 submissions</title></rect>
+<rect x="57.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>13 Jan 2026: 0 submissions</title></rect>
+<rect x="57.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>14 Jan 2026: 0 submissions</title></rect>
+<rect x="57.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>15 Jan 2026: 0 submissions</title></rect>
+<rect x="57.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>16 Jan 2026: 0 submissions</title></rect>
+<rect x="57.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>17 Jan 2026: 0 submissions</title></rect>
+<rect x="68.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>18 Jan 2026: 0 submissions</title></rect>
+<rect x="68.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>19 Jan 2026: 0 submissions</title></rect>
+<rect x="68.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>20 Jan 2026: 0 submissions</title></rect>
+<rect x="68.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>21 Jan 2026: 0 submissions</title></rect>
+<rect x="68.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>22 Jan 2026: 0 submissions</title></rect>
+<rect x="68.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>23 Jan 2026: 0 submissions</title></rect>
+<rect x="68.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>24 Jan 2026: 0 submissions</title></rect>
+<rect x="80.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>25 Jan 2026: 0 submissions</title></rect>
+<rect x="80.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>26 Jan 2026: 0 submissions</title></rect>
+<rect x="80.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>27 Jan 2026: 0 submissions</title></rect>
+<rect x="80.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>28 Jan 2026: 0 submissions</title></rect>
+<rect x="80.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>29 Jan 2026: 0 submissions</title></rect>
+<rect x="80.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>30 Jan 2026: 0 submissions</title></rect>
+<rect x="80.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>31 Jan 2026: 0 submissions</title></rect>
+<text x="91.19999999999999" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Feb</text>
+<rect x="91.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>01 Feb 2026: 0 submissions</title></rect>
+<rect x="91.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>02 Feb 2026: 0 submissions</title></rect>
+<rect x="91.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>03 Feb 2026: 0 submissions</title></rect>
+<rect x="91.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>04 Feb 2026: 0 submissions</title></rect>
+<rect x="91.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>05 Feb 2026: 0 submissions</title></rect>
+<rect x="91.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>06 Feb 2026: 0 submissions</title></rect>
+<rect x="91.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>07 Feb 2026: 0 submissions</title></rect>
+<rect x="102.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>08 Feb 2026: 0 submissions</title></rect>
+<rect x="102.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>09 Feb 2026: 0 submissions</title></rect>
+<rect x="102.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>10 Feb 2026: 0 submissions</title></rect>
+<rect x="102.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>11 Feb 2026: 0 submissions</title></rect>
+<rect x="102.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>12 Feb 2026: 0 submissions</title></rect>
+<rect x="102.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>13 Feb 2026: 0 submissions</title></rect>
+<rect x="102.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>14 Feb 2026: 0 submissions</title></rect>
+<rect x="113.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>15 Feb 2026: 0 submissions</title></rect>
+<rect x="113.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>16 Feb 2026: 0 submissions</title></rect>
+<rect x="113.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>17 Feb 2026: 0 submissions</title></rect>
+<rect x="113.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>18 Feb 2026: 0 submissions</title></rect>
+<rect x="113.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>19 Feb 2026: 0 submissions</title></rect>
+<rect x="113.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>20 Feb 2026: 0 submissions</title></rect>
+<rect x="113.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>21 Feb 2026: 0 submissions</title></rect>
+<rect x="124.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>22 Feb 2026: 0 submissions</title></rect>
+<rect x="124.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>23 Feb 2026: 0 submissions</title></rect>
+<rect x="124.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>24 Feb 2026: 0 submissions</title></rect>
+<rect x="124.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>25 Feb 2026: 0 submissions</title></rect>
+<rect x="124.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>26 Feb 2026: 0 submissions</title></rect>
+<rect x="124.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>27 Feb 2026: 0 submissions</title></rect>
+<rect x="124.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>28 Feb 2026: 0 submissions</title></rect>
+<text x="136.0" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Mar</text>
+<rect x="136.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>01 Mar 2026: 0 submissions</title></rect>
+<rect x="136.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>02 Mar 2026: 0 submissions</title></rect>
+<rect x="136.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>03 Mar 2026: 0 submissions</title></rect>
+<rect x="136.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>04 Mar 2026: 0 submissions</title></rect>
+<rect x="136.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>05 Mar 2026: 0 submissions</title></rect>
+<rect x="136.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>06 Mar 2026: 0 submissions</title></rect>
+<rect x="136.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>07 Mar 2026: 0 submissions</title></rect>
+<rect x="147.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>08 Mar 2026: 0 submissions</title></rect>
+<rect x="147.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>09 Mar 2026: 0 submissions</title></rect>
+<rect x="147.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>10 Mar 2026: 0 submissions</title></rect>
+<rect x="147.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>11 Mar 2026: 0 submissions</title></rect>
+<rect x="147.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>12 Mar 2026: 0 submissions</title></rect>
+<rect x="147.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>13 Mar 2026: 0 submissions</title></rect>
+<rect x="147.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>14 Mar 2026: 0 submissions</title></rect>
+<rect x="158.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>15 Mar 2026: 0 submissions</title></rect>
+<rect x="158.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>16 Mar 2026: 0 submissions</title></rect>
+<rect x="158.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>17 Mar 2026: 0 submissions</title></rect>
+<rect x="158.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>18 Mar 2026: 0 submissions</title></rect>
+<rect x="158.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>19 Mar 2026: 0 submissions</title></rect>
+<rect x="158.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>20 Mar 2026: 0 submissions</title></rect>
+<rect x="158.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>21 Mar 2026: 0 submissions</title></rect>
+<rect x="169.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>22 Mar 2026: 0 submissions</title></rect>
+<rect x="169.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>23 Mar 2026: 0 submissions</title></rect>
+<rect x="169.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>24 Mar 2026: 0 submissions</title></rect>
+<rect x="169.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>25 Mar 2026: 0 submissions</title></rect>
+<rect x="169.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>26 Mar 2026: 0 submissions</title></rect>
+<rect x="169.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>27 Mar 2026: 0 submissions</title></rect>
+<rect x="169.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>28 Mar 2026: 0 submissions</title></rect>
+<rect x="180.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>29 Mar 2026: 0 submissions</title></rect>
+<rect x="180.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>30 Mar 2026: 0 submissions</title></rect>
+<rect x="180.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>31 Mar 2026: 0 submissions</title></rect>
+<rect x="180.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>01 Apr 2026: 0 submissions</title></rect>
+<rect x="180.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>02 Apr 2026: 0 submissions</title></rect>
+<rect x="180.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>03 Apr 2026: 0 submissions</title></rect>
+<rect x="180.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>04 Apr 2026: 0 submissions</title></rect>
+<text x="192.0" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Apr</text>
+<rect x="192.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>05 Apr 2026: 0 submissions</title></rect>
+<rect x="192.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>06 Apr 2026: 0 submissions</title></rect>
+<rect x="192.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>07 Apr 2026: 0 submissions</title></rect>
+<rect x="192.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>08 Apr 2026: 0 submissions</title></rect>
+<rect x="192.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>09 Apr 2026: 0 submissions</title></rect>
+<rect x="192.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>10 Apr 2026: 0 submissions</title></rect>
+<rect x="192.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>11 Apr 2026: 0 submissions</title></rect>
+<rect x="203.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>12 Apr 2026: 0 submissions</title></rect>
+<rect x="203.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>13 Apr 2026: 0 submissions</title></rect>
+<rect x="203.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>14 Apr 2026: 0 submissions</title></rect>
+<rect x="203.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>15 Apr 2026: 0 submissions</title></rect>
+<rect x="203.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>16 Apr 2026: 0 submissions</title></rect>
+<rect x="203.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>17 Apr 2026: 0 submissions</title></rect>
+<rect x="203.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>18 Apr 2026: 0 submissions</title></rect>
+<rect x="214.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>19 Apr 2026: 0 submissions</title></rect>
+<rect x="214.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>20 Apr 2026: 0 submissions</title></rect>
+<rect x="214.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>21 Apr 2026: 0 submissions</title></rect>
+<rect x="214.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>22 Apr 2026: 0 submissions</title></rect>
+<rect x="214.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>23 Apr 2026: 0 submissions</title></rect>
+<rect x="214.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>24 Apr 2026: 0 submissions</title></rect>
+<rect x="214.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>25 Apr 2026: 0 submissions</title></rect>
+<rect x="225.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>26 Apr 2026: 0 submissions</title></rect>
+<rect x="225.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>27 Apr 2026: 0 submissions</title></rect>
+<rect x="225.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>28 Apr 2026: 0 submissions</title></rect>
+<rect x="225.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>29 Apr 2026: 0 submissions</title></rect>
+<rect x="225.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>30 Apr 2026: 0 submissions</title></rect>
+<rect x="225.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>01 May 2026: 0 submissions</title></rect>
+<rect x="225.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>02 May 2026: 0 submissions</title></rect>
+<text x="236.79999999999998" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">May</text>
+<rect x="236.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>03 May 2026: 0 submissions</title></rect>
+<rect x="236.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>04 May 2026: 0 submissions</title></rect>
+<rect x="236.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>05 May 2026: 0 submissions</title></rect>
+<rect x="236.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>06 May 2026: 0 submissions</title></rect>
+<rect x="236.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>07 May 2026: 0 submissions</title></rect>
+<rect x="236.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>08 May 2026: 0 submissions</title></rect>
+<rect x="236.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>09 May 2026: 0 submissions</title></rect>
+<rect x="248.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>10 May 2026: 0 submissions</title></rect>
+<rect x="248.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>11 May 2026: 0 submissions</title></rect>
+<rect x="248.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>12 May 2026: 0 submissions</title></rect>
+<rect x="248.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>13 May 2026: 0 submissions</title></rect>
+<rect x="248.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>14 May 2026: 0 submissions</title></rect>
+<rect x="248.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>15 May 2026: 0 submissions</title></rect>
+<rect x="248.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>16 May 2026: 0 submissions</title></rect>
+<rect x="259.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>17 May 2026: 0 submissions</title></rect>
+<rect x="259.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>18 May 2026: 0 submissions</title></rect>
+<rect x="259.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>19 May 2026: 0 submissions</title></rect>
+<rect x="259.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>20 May 2026: 0 submissions</title></rect>
+<rect x="259.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>21 May 2026: 0 submissions</title></rect>
+<rect x="259.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>22 May 2026: 0 submissions</title></rect>
+<rect x="259.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>23 May 2026: 0 submissions</title></rect>
+<rect x="270.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>24 May 2026: 0 submissions</title></rect>
+<rect x="270.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>25 May 2026: 0 submissions</title></rect>
+<rect x="270.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>26 May 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.3455;0.4818" dur="2.2s" fill="freeze"/></rect>
+<rect x="270.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>27 May 2026: 0 submissions</title></rect>
+<rect x="270.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>28 May 2026: 0 submissions</title></rect>
+<rect x="270.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>29 May 2026: 0 submissions</title></rect>
+<rect x="270.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>30 May 2026: 0 submissions</title></rect>
+<rect x="281.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>31 May 2026: 0 submissions</title></rect>
+<rect x="281.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>01 Jun 2026: 0 submissions</title></rect>
+<rect x="281.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>02 Jun 2026: 0 submissions</title></rect>
+<rect x="281.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>03 Jun 2026: 0 submissions</title></rect>
+<rect x="281.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>04 Jun 2026: 0 submissions</title></rect>
+<rect x="281.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>05 Jun 2026: 0 submissions</title></rect>
+<rect x="281.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>06 Jun 2026: 0 submissions</title></rect>
+<text x="292.79999999999995" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Jun</text>
+<rect x="292.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>07 Jun 2026: 0 submissions</title></rect>
+<rect x="292.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>08 Jun 2026: 0 submissions</title></rect>
+<rect x="292.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>09 Jun 2026: 0 submissions</title></rect>
+<rect x="292.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>10 Jun 2026: 0 submissions</title></rect>
+<rect x="292.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>11 Jun 2026: 0 submissions</title></rect>
+<rect x="292.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>12 Jun 2026: 0 submissions</title></rect>
+<rect x="292.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>13 Jun 2026: 0 submissions</title></rect>
+<rect x="304.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>14 Jun 2026: 0 submissions</title></rect>
+<rect x="304.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>15 Jun 2026: 0 submissions</title></rect>
+<rect x="304.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>16 Jun 2026: 0 submissions</title></rect>
+<rect x="304.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>17 Jun 2026: 0 submissions</title></rect>
+<rect x="304.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>18 Jun 2026: 0 submissions</title></rect>
+<rect x="304.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>19 Jun 2026: 0 submissions</title></rect>
+<rect x="304.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>20 Jun 2026: 0 submissions</title></rect>
+<rect x="315.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>21 Jun 2026: 0 submissions</title></rect>
+<rect x="315.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>22 Jun 2026: 0 submissions</title></rect>
+<rect x="315.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>23 Jun 2026: 0 submissions</title></rect>
+<rect x="315.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>24 Jun 2026: 0 submissions</title></rect>
+<rect x="315.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>25 Jun 2026: 0 submissions</title></rect>
+<rect x="315.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>26 Jun 2026: 0 submissions</title></rect>
+<rect x="315.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>27 Jun 2026: 0 submissions</title></rect>
+<rect x="326.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>28 Jun 2026: 0 submissions</title></rect>
+<rect x="326.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>29 Jun 2026: 0 submissions</title></rect>
+<rect x="326.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>30 Jun 2026: 0 submissions</title></rect>
+<rect x="326.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>01 Jul 2026: 0 submissions</title></rect>
+<rect x="326.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>02 Jul 2026: 0 submissions</title></rect>
+<rect x="326.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>03 Jul 2026: 0 submissions</title></rect>
+<rect x="326.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>04 Jul 2026: 0 submissions</title></rect>
+<text x="337.59999999999997" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Jul</text>
+<rect x="337.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>05 Jul 2026: 0 submissions</title></rect>
+<rect x="337.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>06 Jul 2026: 0 submissions</title></rect>
+<rect x="337.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#161b22"><title>07 Jul 2026: 0 submissions</title></rect>
+<rect x="337.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#161b22"><title>08 Jul 2026: 0 submissions</title></rect>
+<rect x="337.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#161b22"><title>09 Jul 2026: 0 submissions</title></rect>
+<rect x="337.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>10 Jul 2026: 0 submissions</title></rect>
+<rect x="337.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>11 Jul 2026: 0 submissions</title></rect>
+<rect x="348.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#161b22"><title>12 Jul 2026: 0 submissions</title></rect>
+<rect x="348.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#161b22"><title>13 Jul 2026: 0 submissions</title></rect>
+<rect x="348.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>14 Jul 2026: 6 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4409;0.5773" dur="2.2s" fill="freeze"/></rect>
+<rect x="348.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>15 Jul 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4409;0.5773" dur="2.2s" fill="freeze"/></rect>
+<rect x="348.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>16 Jul 2026: 8 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4409;0.5773" dur="2.2s" fill="freeze"/></rect>
+<rect x="348.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>17 Jul 2026: 12 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4409;0.5773" dur="2.2s" fill="freeze"/></rect>
+<rect x="348.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>18 Jul 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4409;0.5773" dur="2.2s" fill="freeze"/></rect>
+<rect x="360.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>19 Jul 2026: 24 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4545;0.5909" dur="2.2s" fill="freeze"/></rect>
+<rect x="360.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>20 Jul 2026: 17 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4545;0.5909" dur="2.2s" fill="freeze"/></rect>
+<rect x="360.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>21 Jul 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4545;0.5909" dur="2.2s" fill="freeze"/></rect>
+<rect x="360.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>22 Jul 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4545;0.5909" dur="2.2s" fill="freeze"/></rect>
+<rect x="360.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>23 Jul 2026: 6 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4545;0.5909" dur="2.2s" fill="freeze"/></rect>
+<rect x="360.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>24 Jul 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4545;0.5909" dur="2.2s" fill="freeze"/></rect>
+<rect x="360.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>25 Jul 2026: 5 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4545;0.5909" dur="2.2s" fill="freeze"/></rect>
+<rect x="371.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>26 Jul 2026: 7 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4682;0.6045" dur="2.2s" fill="freeze"/></rect>
+<rect x="371.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>27 Jul 2026: 10 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4682;0.6045" dur="2.2s" fill="freeze"/></rect>
+<rect x="371.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>28 Jul 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4682;0.6045" dur="2.2s" fill="freeze"/></rect>
+<rect x="371.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>29 Jul 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4682;0.6045" dur="2.2s" fill="freeze"/></rect>
+<rect x="371.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>30 Jul 2026: 6 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4682;0.6045" dur="2.2s" fill="freeze"/></rect>
+<rect x="371.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>31 Jul 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4682;0.6045" dur="2.2s" fill="freeze"/></rect>
+<rect x="371.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>01 Aug 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4682;0.6045" dur="2.2s" fill="freeze"/></rect>
+<text x="382.4" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Aug</text>
+<rect x="382.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>02 Aug 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4818;0.6182" dur="2.2s" fill="freeze"/></rect>
+<rect x="382.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>03 Aug 2026: 8 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4818;0.6182" dur="2.2s" fill="freeze"/></rect>
+<rect x="382.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>04 Aug 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4818;0.6182" dur="2.2s" fill="freeze"/></rect>
+<rect x="382.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>05 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4818;0.6182" dur="2.2s" fill="freeze"/></rect>
+<rect x="382.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>06 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4818;0.6182" dur="2.2s" fill="freeze"/></rect>
+<rect x="382.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>07 Aug 2026: 8 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4818;0.6182" dur="2.2s" fill="freeze"/></rect>
+<rect x="382.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>08 Aug 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4818;0.6182" dur="2.2s" fill="freeze"/></rect>
+<rect x="393.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>09 Aug 2026: 5 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4955;0.6318" dur="2.2s" fill="freeze"/></rect>
+<rect x="393.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>10 Aug 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4955;0.6318" dur="2.2s" fill="freeze"/></rect>
+<rect x="393.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>11 Aug 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4955;0.6318" dur="2.2s" fill="freeze"/></rect>
+<rect x="393.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>12 Aug 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4955;0.6318" dur="2.2s" fill="freeze"/></rect>
+<rect x="393.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>13 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4955;0.6318" dur="2.2s" fill="freeze"/></rect>
+<rect x="393.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>14 Aug 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4955;0.6318" dur="2.2s" fill="freeze"/></rect>
+<rect x="393.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>15 Aug 2026: 16 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4955;0.6318" dur="2.2s" fill="freeze"/></rect>
+<rect x="404.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>16 Aug 2026: 8 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5091;0.6455" dur="2.2s" fill="freeze"/></rect>
+<rect x="404.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>17 Aug 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5091;0.6455" dur="2.2s" fill="freeze"/></rect>
+<rect x="404.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>18 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5091;0.6455" dur="2.2s" fill="freeze"/></rect>
+<rect x="404.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>19 Aug 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5091;0.6455" dur="2.2s" fill="freeze"/></rect>
+<rect x="404.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>20 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5091;0.6455" dur="2.2s" fill="freeze"/></rect>
+<rect x="404.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>21 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5091;0.6455" dur="2.2s" fill="freeze"/></rect>
+<rect x="404.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>22 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5091;0.6455" dur="2.2s" fill="freeze"/></rect>
+<rect x="416.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>23 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5227;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="416.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>24 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5227;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="416.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>25 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5227;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="416.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>26 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5227;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="416.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>27 Aug 2026: 16 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5227;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="416.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>28 Aug 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5227;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="416.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>29 Aug 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5227;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="427.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>30 Aug 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5364;0.6727" dur="2.2s" fill="freeze"/></rect>
+<rect x="427.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>31 Aug 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5364;0.6727" dur="2.2s" fill="freeze"/></rect>
+<rect x="427.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>01 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5364;0.6727" dur="2.2s" fill="freeze"/></rect>
+<rect x="427.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>02 Sep 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5364;0.6727" dur="2.2s" fill="freeze"/></rect>
+<rect x="427.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>03 Sep 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5364;0.6727" dur="2.2s" fill="freeze"/></rect>
+<rect x="427.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>04 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5364;0.6727" dur="2.2s" fill="freeze"/></rect>
+<rect x="427.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>05 Sep 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5364;0.6727" dur="2.2s" fill="freeze"/></rect>
+<text x="438.4" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Sep</text>
+<rect x="438.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>06 Sep 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5500;0.6864" dur="2.2s" fill="freeze"/></rect>
+<rect x="438.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>07 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5500;0.6864" dur="2.2s" fill="freeze"/></rect>
+<rect x="438.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>08 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5500;0.6864" dur="2.2s" fill="freeze"/></rect>
+<rect x="438.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>09 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5500;0.6864" dur="2.2s" fill="freeze"/></rect>
+<rect x="438.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>10 Sep 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5500;0.6864" dur="2.2s" fill="freeze"/></rect>
+<rect x="438.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>11 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5500;0.6864" dur="2.2s" fill="freeze"/></rect>
+<rect x="438.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>12 Sep 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5500;0.6864" dur="2.2s" fill="freeze"/></rect>
+<rect x="449.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>13 Sep 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5636;0.7000" dur="2.2s" fill="freeze"/></rect>
+<rect x="449.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>14 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5636;0.7000" dur="2.2s" fill="freeze"/></rect>
+<rect x="449.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>15 Sep 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5636;0.7000" dur="2.2s" fill="freeze"/></rect>
+<rect x="449.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>16 Sep 2026: 13 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5636;0.7000" dur="2.2s" fill="freeze"/></rect>
+<rect x="449.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>17 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5636;0.7000" dur="2.2s" fill="freeze"/></rect>
+<rect x="449.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>18 Sep 2026: 3 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5636;0.7000" dur="2.2s" fill="freeze"/></rect>
+<rect x="449.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>19 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5636;0.7000" dur="2.2s" fill="freeze"/></rect>
+<rect x="460.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>20 Sep 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5773;0.7136" dur="2.2s" fill="freeze"/></rect>
+<rect x="460.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>21 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5773;0.7136" dur="2.2s" fill="freeze"/></rect>
+<rect x="460.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>22 Sep 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5773;0.7136" dur="2.2s" fill="freeze"/></rect>
+<rect x="460.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>23 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5773;0.7136" dur="2.2s" fill="freeze"/></rect>
+<rect x="460.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>24 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5773;0.7136" dur="2.2s" fill="freeze"/></rect>
+<rect x="460.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>25 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5773;0.7136" dur="2.2s" fill="freeze"/></rect>
+<rect x="460.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>26 Sep 2026: 7 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5773;0.7136" dur="2.2s" fill="freeze"/></rect>
+<rect x="472.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>27 Sep 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5909;0.7273" dur="2.2s" fill="freeze"/></rect>
+<rect x="472.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>28 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5909;0.7273" dur="2.2s" fill="freeze"/></rect>
+<rect x="472.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>29 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5909;0.7273" dur="2.2s" fill="freeze"/></rect>
+<rect x="472.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>30 Sep 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5909;0.7273" dur="2.2s" fill="freeze"/></rect>
+<rect x="472.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>01 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5909;0.7273" dur="2.2s" fill="freeze"/></rect>
+<rect x="472.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>02 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5909;0.7273" dur="2.2s" fill="freeze"/></rect>
+<rect x="472.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>03 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.5909;0.7273" dur="2.2s" fill="freeze"/></rect>
+<text x="483.2" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Oct</text>
+<rect x="483.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>04 Oct 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6045;0.7409" dur="2.2s" fill="freeze"/></rect>
+<rect x="483.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>05 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6045;0.7409" dur="2.2s" fill="freeze"/></rect>
+<rect x="483.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>06 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6045;0.7409" dur="2.2s" fill="freeze"/></rect>
+<rect x="483.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>07 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6045;0.7409" dur="2.2s" fill="freeze"/></rect>
+<rect x="483.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>08 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6045;0.7409" dur="2.2s" fill="freeze"/></rect>
+<rect x="483.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>09 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6045;0.7409" dur="2.2s" fill="freeze"/></rect>
+<rect x="483.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>10 Oct 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6045;0.7409" dur="2.2s" fill="freeze"/></rect>
+<rect x="494.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>11 Oct 2026: 6 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6182;0.7545" dur="2.2s" fill="freeze"/></rect>
+<rect x="494.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>12 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6182;0.7545" dur="2.2s" fill="freeze"/></rect>
+<rect x="494.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>13 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6182;0.7545" dur="2.2s" fill="freeze"/></rect>
+<rect x="494.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>14 Oct 2026: 7 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6182;0.7545" dur="2.2s" fill="freeze"/></rect>
+<rect x="494.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>15 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6182;0.7545" dur="2.2s" fill="freeze"/></rect>
+<rect x="494.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>16 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6182;0.7545" dur="2.2s" fill="freeze"/></rect>
+<rect x="494.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>17 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6182;0.7545" dur="2.2s" fill="freeze"/></rect>
+<rect x="505.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>18 Oct 2026: 6 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6318;0.7682" dur="2.2s" fill="freeze"/></rect>
+<rect x="505.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>19 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6318;0.7682" dur="2.2s" fill="freeze"/></rect>
+<rect x="505.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>20 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6318;0.7682" dur="2.2s" fill="freeze"/></rect>
+<rect x="505.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>21 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6318;0.7682" dur="2.2s" fill="freeze"/></rect>
+<rect x="505.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>22 Oct 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6318;0.7682" dur="2.2s" fill="freeze"/></rect>
+<rect x="505.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>23 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6318;0.7682" dur="2.2s" fill="freeze"/></rect>
+<rect x="505.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>24 Oct 2026: 10 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6318;0.7682" dur="2.2s" fill="freeze"/></rect>
+<rect x="516.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>25 Oct 2026: 6 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6455;0.7818" dur="2.2s" fill="freeze"/></rect>
+<rect x="516.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#7ff2e8"><title>26 Oct 2026: 4 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6455;0.7818" dur="2.2s" fill="freeze"/></rect>
+<rect x="516.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>27 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6455;0.7818" dur="2.2s" fill="freeze"/></rect>
+<rect x="516.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>28 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6455;0.7818" dur="2.2s" fill="freeze"/></rect>
+<rect x="516.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>29 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6455;0.7818" dur="2.2s" fill="freeze"/></rect>
+<rect x="516.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>30 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6455;0.7818" dur="2.2s" fill="freeze"/></rect>
+<rect x="516.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>31 Oct 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6455;0.7818" dur="2.2s" fill="freeze"/></rect>
+<text x="528.0" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Nov</text>
+<rect x="528.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>01 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6591;0.7955" dur="2.2s" fill="freeze"/></rect>
+<rect x="528.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>02 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6591;0.7955" dur="2.2s" fill="freeze"/></rect>
+<rect x="528.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>03 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6591;0.7955" dur="2.2s" fill="freeze"/></rect>
+<rect x="528.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>04 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6591;0.7955" dur="2.2s" fill="freeze"/></rect>
+<rect x="528.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>05 Nov 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6591;0.7955" dur="2.2s" fill="freeze"/></rect>
+<rect x="528.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>06 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6591;0.7955" dur="2.2s" fill="freeze"/></rect>
+<rect x="528.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>07 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6591;0.7955" dur="2.2s" fill="freeze"/></rect>
+<rect x="539.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>08 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6727;0.8091" dur="2.2s" fill="freeze"/></rect>
+<rect x="539.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>09 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6727;0.8091" dur="2.2s" fill="freeze"/></rect>
+<rect x="539.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>10 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6727;0.8091" dur="2.2s" fill="freeze"/></rect>
+<rect x="539.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>11 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6727;0.8091" dur="2.2s" fill="freeze"/></rect>
+<rect x="539.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>12 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6727;0.8091" dur="2.2s" fill="freeze"/></rect>
+<rect x="539.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>13 Nov 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6727;0.8091" dur="2.2s" fill="freeze"/></rect>
+<rect x="539.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>14 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6727;0.8091" dur="2.2s" fill="freeze"/></rect>
+<rect x="550.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>15 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6864;0.8227" dur="2.2s" fill="freeze"/></rect>
+<rect x="550.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>16 Nov 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6864;0.8227" dur="2.2s" fill="freeze"/></rect>
+<rect x="550.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>17 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6864;0.8227" dur="2.2s" fill="freeze"/></rect>
+<rect x="550.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>18 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6864;0.8227" dur="2.2s" fill="freeze"/></rect>
+<rect x="550.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>19 Nov 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6864;0.8227" dur="2.2s" fill="freeze"/></rect>
+<rect x="550.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>20 Nov 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6864;0.8227" dur="2.2s" fill="freeze"/></rect>
+<rect x="550.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>21 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.6864;0.8227" dur="2.2s" fill="freeze"/></rect>
+<rect x="561.6" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>22 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7000;0.8364" dur="2.2s" fill="freeze"/></rect>
+<rect x="561.6" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>23 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7000;0.8364" dur="2.2s" fill="freeze"/></rect>
+<rect x="561.6" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>24 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7000;0.8364" dur="2.2s" fill="freeze"/></rect>
+<rect x="561.6" y="255.6" width="8.6" height="8.6" rx="2" fill="#2cc5b8"><title>25 Nov 2026: 2 submissions</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7000;0.8364" dur="2.2s" fill="freeze"/></rect>
+<rect x="561.6" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>26 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7000;0.8364" dur="2.2s" fill="freeze"/></rect>
+<rect x="561.6" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>27 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7000;0.8364" dur="2.2s" fill="freeze"/></rect>
+<rect x="561.6" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>28 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7000;0.8364" dur="2.2s" fill="freeze"/></rect>
+<rect x="572.8" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>29 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7136;0.8500" dur="2.2s" fill="freeze"/></rect>
+<rect x="572.8" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>30 Nov 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7136;0.8500" dur="2.2s" fill="freeze"/></rect>
+<rect x="572.8" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>01 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7136;0.8500" dur="2.2s" fill="freeze"/></rect>
+<rect x="572.8" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>02 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7136;0.8500" dur="2.2s" fill="freeze"/></rect>
+<rect x="572.8" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>03 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7136;0.8500" dur="2.2s" fill="freeze"/></rect>
+<rect x="572.8" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>04 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7136;0.8500" dur="2.2s" fill="freeze"/></rect>
+<rect x="572.8" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>05 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7136;0.8500" dur="2.2s" fill="freeze"/></rect>
+<text x="584.0" y="215" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#8b949e" text-anchor="start">Dec</text>
+<rect x="584.0" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>06 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7273;0.8636" dur="2.2s" fill="freeze"/></rect>
+<rect x="584.0" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>07 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7273;0.8636" dur="2.2s" fill="freeze"/></rect>
+<rect x="584.0" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>08 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7273;0.8636" dur="2.2s" fill="freeze"/></rect>
+<rect x="584.0" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>09 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7273;0.8636" dur="2.2s" fill="freeze"/></rect>
+<rect x="584.0" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>10 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7273;0.8636" dur="2.2s" fill="freeze"/></rect>
+<rect x="584.0" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>11 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7273;0.8636" dur="2.2s" fill="freeze"/></rect>
+<rect x="584.0" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>12 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7273;0.8636" dur="2.2s" fill="freeze"/></rect>
+<rect x="595.2" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>13 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7409;0.8773" dur="2.2s" fill="freeze"/></rect>
+<rect x="595.2" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>14 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7409;0.8773" dur="2.2s" fill="freeze"/></rect>
+<rect x="595.2" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>15 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7409;0.8773" dur="2.2s" fill="freeze"/></rect>
+<rect x="595.2" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>16 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7409;0.8773" dur="2.2s" fill="freeze"/></rect>
+<rect x="595.2" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>17 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7409;0.8773" dur="2.2s" fill="freeze"/></rect>
+<rect x="595.2" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>18 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7409;0.8773" dur="2.2s" fill="freeze"/></rect>
+<rect x="595.2" y="289.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>19 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7409;0.8773" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="222.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>20 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>21 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>22 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>23 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a" stroke="#FFA116" stroke-width="1.3"><title>24 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<clipPath id="heat"><rect x="24" y="219" width="594" height="81"/></clipPath>
+<g clip-path="url(#heat)"><rect x="-12" y="219" width="36" height="81" fill="url(#scan)"><animateTransform attributeName="transform" type="translate" values="0 0;630 0;630 0" keyTimes="0;0.7;1" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect></g>
+<text x="647.5999999999999" y="252" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="30" font-weight="700" fill="#4FD1C5" text-anchor="start">164</text>
+<text x="709.5999999999999" y="252" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#c9d1d9" text-anchor="start">day streak</text>
+<text x="647.5999999999999" y="274" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="start">best 164 · 165 active days</text>
+<text x="647.5999999999999" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="start">448 submissions / yr</text>
+</svg>

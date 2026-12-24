@@ -141,15 +141,16 @@ def board_svg(state: dict) -> str:
 
 
 def readme_block(state: dict) -> str:
-    rows = "\n".join(f"| [@{r['user']}](https://github.com/{r['user']}) | {r['dir']} | {r['result']} |"
-                     for r in state["recent"]) or "| _nobody yet, be the first!_ | | |"
+    """One centred line: last move and top movers (kept short so the README stays compact)."""
+    if state["recent"]:
+        r = state["recent"][0]
+        last = f'last: <a href="https://github.com/{r["user"]}">@{r["user"]}</a> {r["dir"]} ({r["result"]})'
+    else:
+        last = "nobody has moved yet, be the first!"
     top = sorted(state["contributors"].items(), key=lambda kv: (-kv[1], kv[0].lower()))[:3]
-    medals = " · ".join(f"[@{u}](https://github.com/{u}) ({n})" for u, n in top) or "—"
-    return (f"{START_MARK}\n"
-            f"**Moves this maze:** {state['moves']} &nbsp;·&nbsp; **Mazes escaped:** {state['solved']} "
-            f"&nbsp;·&nbsp; **Top movers:** {medals}\n\n"
-            f"| Player | Move | Result |\n|:--|:--|:--|\n{rows}\n"
-            f"{END_MARK}")
+    movers = ", ".join(f'<a href="https://github.com/{u}">@{u}</a> {n}' for u, n in top)
+    parts = [last] + ([f"top movers: {movers}"] if movers else [])
+    return f'{START_MARK}\n<p align="center"><sub>{" &nbsp;·&nbsp; ".join(parts)}</sub></p>\n{END_MARK}'
 
 
 def render(state: dict) -> None:
