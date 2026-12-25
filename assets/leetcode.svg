@@ -5,7 +5,7 @@
 <circle cx="32" cy="31" r="6" fill="#FFA116"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
 <text x="46" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFA116" text-anchor="start">LeetCode</text>
 <text x="132" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="start">· kartikey_cs</text>
-<text x="856" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">rank #594,641</text>
+<text x="856" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">rank #589,120</text>
 <circle cx="84" cy="118" r="44" fill="none" stroke="#21262d" stroke-width="10"/>
 <circle cx="84" cy="118" r="44" fill="none" stroke="#00B8A3" stroke-width="10" stroke-dasharray="107.02 276.46" stroke-dashoffset="-0.00" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.1000;0.3000" dur="2s" fill="freeze"/></circle>
 <circle cx="84" cy="118" r="44" fill="none" stroke="#FFC01E" stroke-width="10" stroke-dasharray="129.81 276.46" stroke-dashoffset="-107.02" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.2750;0.4750" dur="2s" fill="freeze"/></circle>
@@ -417,7 +417,8 @@
 <rect x="606.4" y="233.2" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>21 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
 <rect x="606.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>22 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
 <rect x="606.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>23 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
-<rect x="606.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a" stroke="#FFA116" stroke-width="1.3"><title>24 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>24 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22" stroke="#FFA116" stroke-width="1.3"><title>25 Dec 2026: 0 submissions</title></rect>
 <clipPath id="heat"><rect x="24" y="219" width="594" height="81"/></clipPath>
 <g clip-path="url(#heat)"><rect x="-12" y="219" width="36" height="81" fill="url(#scan)"><animateTransform attributeName="transform" type="translate" values="0 0;630 0;630 0" keyTimes="0;0.7;1" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect></g>
 <text x="647.5999999999999" y="252" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="30" font-weight="700" fill="#4FD1C5" text-anchor="start">164</text>
