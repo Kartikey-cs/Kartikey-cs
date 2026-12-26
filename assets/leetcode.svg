@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="312" viewBox="0 0 880 312" role="img" aria-label="LeetCode stats for kartikey_cs: 279 problems solved">
-<title>LeetCode: 279 solved (108 easy, 131 medium, 40 hard)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="312" viewBox="0 0 880 312" role="img" aria-label="LeetCode stats for kartikey_cs: 280 problems solved">
+<title>LeetCode: 280 solved (108 easy, 132 medium, 40 hard)</title>
 <defs><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#4FD1C5" stop-opacity="0"/><stop offset=".5" stop-color="#4FD1C5" stop-opacity=".25"/><stop offset="1" stop-color="#4FD1C5" stop-opacity="0"/></linearGradient></defs>
 <rect x="1" y="1" width="878" height="310" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
 <circle cx="32" cy="31" r="6" fill="#FFA116"><animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>
 <text x="46" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFA116" text-anchor="start">LeetCode</text>
 <text x="132" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#8b949e" text-anchor="start">· kartikey_cs</text>
-<text x="856" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">rank #589,120</text>
+<text x="856" y="37" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">rank #589,322</text>
 <circle cx="84" cy="118" r="44" fill="none" stroke="#21262d" stroke-width="10"/>
-<circle cx="84" cy="118" r="44" fill="none" stroke="#00B8A3" stroke-width="10" stroke-dasharray="107.02 276.46" stroke-dashoffset="-0.00" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.1000;0.3000" dur="2s" fill="freeze"/></circle>
-<circle cx="84" cy="118" r="44" fill="none" stroke="#FFC01E" stroke-width="10" stroke-dasharray="129.81 276.46" stroke-dashoffset="-107.02" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.2750;0.4750" dur="2s" fill="freeze"/></circle>
-<circle cx="84" cy="118" r="44" fill="none" stroke="#FF375F" stroke-width="10" stroke-dasharray="39.64 276.46" stroke-dashoffset="-236.82" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4500;0.6500" dur="2s" fill="freeze"/></circle>
-<text x="84" y="123" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">279</text>
+<circle cx="84" cy="118" r="44" fill="none" stroke="#00B8A3" stroke-width="10" stroke-dasharray="106.63 276.46" stroke-dashoffset="-0.00" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.1000;0.3000" dur="2s" fill="freeze"/></circle>
+<circle cx="84" cy="118" r="44" fill="none" stroke="#FFC01E" stroke-width="10" stroke-dasharray="130.33 276.46" stroke-dashoffset="-106.63" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.2750;0.4750" dur="2s" fill="freeze"/></circle>
+<circle cx="84" cy="118" r="44" fill="none" stroke="#FF375F" stroke-width="10" stroke-dasharray="39.49 276.46" stroke-dashoffset="-236.97" transform="rotate(-90 84 118)"><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.4500;0.6500" dur="2s" fill="freeze"/></circle>
+<text x="84" y="123" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">280</text>
 <text x="84" y="140" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="middle">solved</text>
 <text x="84" y="184" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="middle">of 4,152</text>
 <text x="168" y="82" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#00B8A3" text-anchor="start">Easy</text>
@@ -18,9 +18,9 @@
 <rect x="168" y="89" width="290" height="6" rx="3" fill="#21262d"/>
 <rect x="168" y="89" width="31.9" height="6" rx="3" fill="#00B8A3"><animate attributeName="width" values="0;0;31.9" keyTimes="0.0000;0.0909;0.5455" dur="2.2s" fill="freeze"/></rect>
 <text x="168" y="120" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFC01E" text-anchor="start">Medium</text>
-<text x="458" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#c9d1d9" text-anchor="end">131 / 2,166</text>
+<text x="458" y="120" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#c9d1d9" text-anchor="end">132 / 2,166</text>
 <rect x="168" y="127" width="290" height="6" rx="3" fill="#21262d"/>
-<rect x="168" y="127" width="17.5" height="6" rx="3" fill="#FFC01E"><animate attributeName="width" values="0;0;17.5" keyTimes="0.0000;0.2045;0.6591" dur="2.2s" fill="freeze"/></rect>
+<rect x="168" y="127" width="17.7" height="6" rx="3" fill="#FFC01E"><animate attributeName="width" values="0;0;17.7" keyTimes="0.0000;0.2045;0.6591" dur="2.2s" fill="freeze"/></rect>
 <text x="168" y="158" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FF375F" text-anchor="start">Hard</text>
 <text x="458" y="158" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#c9d1d9" text-anchor="end">40 / 1,004</text>
 <rect x="168" y="165" width="290" height="6" rx="3" fill="#21262d"/>
@@ -29,8 +29,8 @@
 <rect x="590" y="71" width="232.0" height="10" rx="3" fill="#4FD1C5"><animate attributeName="width" values="0;0;232.0" keyTimes="0.0000;0.1500;0.5500" dur="2s" fill="freeze"/></rect>
 <text x="828.0" y="80" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">236</text>
 <text x="510" y="106" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">C++</text>
-<rect x="590" y="97" width="40.3" height="10" rx="3" fill="#2c6f69"><animate attributeName="width" values="0;0;40.3" keyTimes="0.0000;0.2250;0.6250" dur="2s" fill="freeze"/></rect>
-<text x="636.3050847457628" y="106" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">41</text>
+<rect x="590" y="97" width="41.3" height="10" rx="3" fill="#2c6f69"><animate attributeName="width" values="0;0;41.3" keyTimes="0.0000;0.2250;0.6250" dur="2s" fill="freeze"/></rect>
+<text x="637.2881355932203" y="106" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">42</text>
 <text x="510" y="132" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">Go</text>
 <rect x="590" y="123" width="3.0" height="10" rx="3" fill="#2c6f69"><animate attributeName="width" values="0;0;3.0" keyTimes="0.0000;0.3000;0.7000" dur="2s" fill="freeze"/></rect>
 <text x="599" y="132" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">2</text>
@@ -418,11 +418,12 @@
 <rect x="606.4" y="244.4" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>22 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
 <rect x="606.4" y="255.6" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>23 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
 <rect x="606.4" y="266.8" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>24 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
-<rect x="606.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#161b22" stroke="#FFA116" stroke-width="1.3"><title>25 Dec 2026: 0 submissions</title></rect>
+<rect x="606.4" y="278.0" width="8.6" height="8.6" rx="2" fill="#0e4f4a"><title>25 Dec 2026: 1 submission</title><animate attributeName="opacity" values="0;0;1" keyTimes="0.0000;0.7545;0.8909" dur="2.2s" fill="freeze"/></rect>
+<rect x="606.4" y="289.2" width="8.6" height="8.6" rx="2" fill="#161b22" stroke="#FFA116" stroke-width="1.3"><title>26 Dec 2026: 0 submissions</title></rect>
 <clipPath id="heat"><rect x="24" y="219" width="594" height="81"/></clipPath>
 <g clip-path="url(#heat)"><rect x="-12" y="219" width="36" height="81" fill="url(#scan)"><animateTransform attributeName="transform" type="translate" values="0 0;630 0;630 0" keyTimes="0;0.7;1" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect></g>
-<text x="647.5999999999999" y="252" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="30" font-weight="700" fill="#4FD1C5" text-anchor="start">164</text>
+<text x="647.5999999999999" y="252" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="30" font-weight="700" fill="#4FD1C5" text-anchor="start">165</text>
 <text x="709.5999999999999" y="252" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#c9d1d9" text-anchor="start">day streak</text>
-<text x="647.5999999999999" y="274" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="start">best 164 · 165 active days</text>
-<text x="647.5999999999999" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="start">448 submissions / yr</text>
+<text x="647.5999999999999" y="274" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="start">best 165 · 166 active days</text>
+<text x="647.5999999999999" y="292" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="400" fill="#8b949e" text-anchor="start">449 submissions / yr</text>
 </svg>
