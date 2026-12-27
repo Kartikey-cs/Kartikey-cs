@@ -79,8 +79,7 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
 ## Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kartikey-cs&show_icons=true&theme=transparent&hide_border=true&title_color=4FD1C5&icon_color=4FD1C5&text_color=8b949e&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kartikey-cs&hide=jupyter%20notebook,makefile&layout=compact&theme=transparent&hide_border=true&title_color=4FD1C5&text_color=8b949e" alt="Top languages"/>
+  <a href="https://github.com/Kartikey-cs?tab=repositories"><img src="assets/github.svg" width="100%" alt="GitHub stats for Kartikey-cs: commits this year, pull requests, stars, repositories and languages"/></a>
 </p>
 
 <p align="center">
