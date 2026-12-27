@@ -4,13 +4,12 @@
 
 <p align="center">
   <a href="https://github.com/Kartikey-cs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=C+%2F+C%2B%2B+%E2%80%94+mazes%2C+graphs+%26+path-finding;Python+%E2%80%94+ML+pipelines+on+real+telemetry;XGBoost+flags+92%25+of+overheating+readings;BFS%2C+DFS%2C+Dijkstra%2C+A*+%E2%80%94+pick+your+fighter" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=Python+%E2%80%94+ML+pipelines+on+real+telemetry;XGBoost+flags+92%25+of+overheating+readings;Boosting+models%2C+tuned+with+Optuna" alt="Typing intro"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Kartikey-cs/ai-ml-pbl"><img src="https://img.shields.io/badge/Overheating%20ML-explore-F59E0B?style=for-the-badge&logo=python&logoColor=white" alt="Overheating classifier"/></a>
-  <a href="https://github.com/Kartikey-cs/maze"><img src="https://img.shields.io/badge/MazeQuest-play-4FD1C5?style=for-the-badge&logo=c&logoColor=white" alt="MazeQuest"/></a>
   <a href="https://github.com/Kartikey-cs?tab=repositories"><img src="https://img.shields.io/badge/Repos-browse-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
   <img src="https://komarev.com/ghpvc/?username=Kartikey-cs&style=for-the-badge&color=203a43&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
@@ -19,10 +18,11 @@
 
 ## About me
 
-```c
-struct Dev kartikey = { .langs  = { "C", "C++", "Python" },
-                        .into   = { "graphs", "raylib", "classical ML" },
-                        .status = "Building things, hopefully 🤞" };
+```python
+kartikey = {
+    "into":   ["machine learning", "data pipelines"],
+    "status": "Building things, hopefully 🤞",
+}
 ```
 
 <p align="center">
@@ -75,43 +75,6 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
 <!-- ML:TABLE:END -->
 
 </details>
-
-### MazeQuest &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/maze)
-
-A maze game in C and C++ (raylib). Mazes come from a DFS backtracker, live in an adjacency-list graph on hand-written queue/stack/min-heap structures, and are checked with BFS and DFS. Players get Elo-style ratings, an adaptive mode picks mazes that suit them, and you can race BFS, DFS, Dijkstra and A\* on the same maze:
-
-<p align="center">
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-bfs.svg" width="24%" alt="BFS solving the maze: explores 153 cells, finds a 38-step path"/></a>
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-dfs.svg" width="24%" alt="DFS solving the maze: explores 135 cells, finds a 104-step path"/></a>
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-dijkstra.svg" width="24%" alt="Dijkstra solving the maze: explores 153 cells, finds a 38-step path"/></a>
-  <a href="https://github.com/Kartikey-cs/maze/blob/main/include/maze_solvers.hpp"><img src="assets/race-astar.svg" width="24%" alt="A* solving the maze: explores 90 cells, finds a 38-step path"/></a>
-</p>
-
-#### Play the community maze
-
-Everyone moves the same dot: click an arrow, press **Create** on the issue, and a bot moves it.
-
-<p align="center">
-  <img src="game/board-1.svg" alt="Community maze board" width="300"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Kartikey-cs/Kartikey-cs/issues/new?title=maze%7Cup&body=Just%20press%20%2A%2ACreate%2A%2A%20below%20and%20don%27t%20change%20the%20title.%0A%0AA%20bot%20will%20make%20the%20move%20within%20about%20a%20minute%2C%20reply%20here%20and%20close%20this%20issue.%20The%20board%20image%20can%20take%20a%20few%20minutes%20to%20refresh."><img src="https://img.shields.io/badge/%E2%96%B2-UP-4FD1C5?style=for-the-badge" alt="Move up"/></a>
-  <br/>
-  <a href="https://github.com/Kartikey-cs/Kartikey-cs/issues/new?title=maze%7Cleft&body=Just%20press%20%2A%2ACreate%2A%2A%20below%20and%20don%27t%20change%20the%20title.%0A%0AA%20bot%20will%20make%20the%20move%20within%20about%20a%20minute%2C%20reply%20here%20and%20close%20this%20issue.%20The%20board%20image%20can%20take%20a%20few%20minutes%20to%20refresh."><img src="https://img.shields.io/badge/%E2%97%80-LEFT-4FD1C5?style=for-the-badge" alt="Move left"/></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Kartikey-cs/Kartikey-cs/issues/new?title=maze%7Cright&body=Just%20press%20%2A%2ACreate%2A%2A%20below%20and%20don%27t%20change%20the%20title.%0A%0AA%20bot%20will%20make%20the%20move%20within%20about%20a%20minute%2C%20reply%20here%20and%20close%20this%20issue.%20The%20board%20image%20can%20take%20a%20few%20minutes%20to%20refresh."><img src="https://img.shields.io/badge/RIGHT-%E2%96%B6-4FD1C5?style=for-the-badge" alt="Move right"/></a>
-  <br/>
-  <a href="https://github.com/Kartikey-cs/Kartikey-cs/issues/new?title=maze%7Cdown&body=Just%20press%20%2A%2ACreate%2A%2A%20below%20and%20don%27t%20change%20the%20title.%0A%0AA%20bot%20will%20make%20the%20move%20within%20about%20a%20minute%2C%20reply%20here%20and%20close%20this%20issue.%20The%20board%20image%20can%20take%20a%20few%20minutes%20to%20refresh."><img src="https://img.shields.io/badge/%E2%96%BC-DOWN-4FD1C5?style=for-the-badge" alt="Move down"/></a>
-</p>
-
-<!-- MAZE:START -->
-<p align="center"><sub>last: <a href="https://github.com/Kartikey-cs">@Kartikey-cs</a> left (moved) &nbsp;·&nbsp; top movers: <a href="https://github.com/Kartikey-cs">@Kartikey-cs</a> 2</sub></p>
-<!-- MAZE:END -->
-
-### raylib-test &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/raylib-test)
-
-My sandbox fork of [raylib](https://github.com/raysan5/raylib), the C game-programming library behind MazeQuest's graphics.
 
 ## Stats
 
