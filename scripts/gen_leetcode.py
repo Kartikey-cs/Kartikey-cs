@@ -11,11 +11,12 @@ from __future__ import annotations
 
 import datetime as dt
 import json
-import math
 import sys
 import urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
+
+from cardstyle import COLD, HAZE, INK, NIGHT, RULE, figure, header, heat, open_svg
 
 USER = "kartikey_cs"
 OUT = Path(__file__).resolve().parent.parent / "assets" / "leetcode.svg"
@@ -31,13 +32,7 @@ query($u: String!) {
   }
 }"""
 
-FONT = "Segoe UI, Ubuntu, Helvetica, Arial, sans-serif"
-MONO = "ui-monospace, SFMono-Regular, Consolas, monospace"
-BG, BORDER, MUTED, TEXT = "#0d1117", "#30363d", "#8b949e", "#c9d1d9"
-TEAL, ORANGE = "#4FD1C5", "#FFA116"
-DIFF = {"Easy": "#00B8A3", "Medium": "#FFC01E", "Hard": "#FF375F"}  # LeetCode's own difficulty colours
-HEAT = ["#161b22", "#0e4f4a", "#138a80", "#2cc5b8", "#7ff2e8"]
-W, H = 880, 312
+W, H = 880, 302
 
 
 def fetch() -> dict:
@@ -53,129 +48,137 @@ def fetch() -> dict:
     return data
 
 
-def kt(*t: float) -> str:
-    return ";".join(f"{x:.4f}" for x in t)
+DIFF_HEAT = {"Easy": 0.52, "Medium": 0.7, "Hard": 0.93}   # difficulty as temperature: hard runs hottest
 
 
-def grow(start: float, end: float, dur: float) -> str:
-    """keyTimes for an animation that starts at 0s (so it never stays hidden) and grows between start..end."""
-    return kt(0, start / dur, end / dur)
-
-
-def text(x, y, s, size=12, fill=TEXT, weight=400, anchor="start", font=FONT):
-    return (f'<text x="{x}" y="{y}" font-family="{font}" font-size="{size}" font-weight="{weight}" '
-            f'fill="{fill}" text-anchor="{anchor}">{escape(str(s))}</text>')
+def hottest(cal: dict[dt.date, int], start: dt.date, n: int = 3) -> list[dt.date]:
+    """Busiest days, at least four weeks apart so the spot meter visibly moves between them."""
+    picked: list[dt.date] = []
+    for day, count in sorted(cal.items(), key=lambda kv: -kv[1]):
+        if count and day >= start and all(abs((day - p).days) >= 28 for p in picked):
+            picked.append(day)
+        if len(picked) == n:
+            break
+    return picked
 
 
 def card(data: dict, today: dt.date) -> str:
     m = data["matchedUser"]
     totals = {d["difficulty"]: d["count"] for d in data["allQuestionsCount"]}
     solved = {d["difficulty"]: d["count"] for d in m["submitStatsGlobal"]["acSubmissionNum"]}
-    langs = sorted(m["languageProblemCount"], key=lambda l: -l["problemsSolved"])[:4]
+    langs = sorted(m["languageProblemCount"], key=lambda l: -l["problemsSolved"])
     cal_raw = json.loads(m["userCalendar"]["submissionCalendar"])
     cal = {dt.datetime.fromtimestamp(int(k), dt.timezone.utc).date(): v for k, v in cal_raw.items()}
 
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-           f'aria-label="LeetCode stats for {USER}: {solved["All"]} problems solved">',
-           f'<title>LeetCode: {solved["All"]} solved ({solved["Easy"]} easy, {solved["Medium"]} medium, {solved["Hard"]} hard)</title>',
-           '<defs><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#4FD1C5" stop-opacity="0"/>'
-           '<stop offset=".5" stop-color="#4FD1C5" stop-opacity=".25"/><stop offset="1" stop-color="#4FD1C5" stop-opacity="0"/>'
-           '</linearGradient></defs>',
-           f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="2"/>']
-
-    # header
-    out.append(f'<circle cx="32" cy="31" r="6" fill="{ORANGE}"><animate attributeName="opacity" '
-               f'values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>')
-    out.append(text(46, 37, "LeetCode", 19, ORANGE, 700))
-    out.append(text(132, 37, f"· {USER}", 14, MUTED))
-    out.append(text(W - 24, 37, f"rank #{m['profile']['ranking']:,}", 12, MUTED, anchor="end"))
-
-    # ring: solved split by difficulty
-    cx, cy, r = 84, 118, 44
-    circ = 2 * math.pi * r
-    out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#21262d" stroke-width="10"/>')
-    offset = 0.0
-    for i, d in enumerate(("Easy", "Medium", "Hard")):
-        seg = solved[d] / max(solved["All"], 1) * circ
-        start = 0.2 + i * 0.35
-        out.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{DIFF[d]}" stroke-width="10" '
-                   f'stroke-dasharray="{seg:.2f} {circ:.2f}" stroke-dashoffset="{-offset:.2f}" transform="rotate(-90 {cx} {cy})">'
-                   f'<animate attributeName="opacity" values="0;0;1" keyTimes="{grow(start, start + .4, 2.0)}" '
-                   f'dur="2s" fill="freeze"/></circle>')
-        offset += seg
-    out.append(text(cx, cy + 5, solved["All"], 26, "#ffffff", 700, "middle", MONO))
-    out.append(text(cx, cy + 22, "solved", 11, MUTED, anchor="middle"))
-    out.append(text(cx, 184, f"of {totals['All']:,}", 11, MUTED, anchor="middle"))
-
-    # difficulty bars
-    bx, bw = 168, 290
-    for i, d in enumerate(("Easy", "Medium", "Hard")):
-        y = 82 + i * 38
-        width = max(solved[d] / max(totals[d], 1) * bw, 3)
-        out.append(text(bx, y, d, 12.5, DIFF[d], 700))
-        out.append(text(bx + bw, y, f"{solved[d]} / {totals[d]:,}", 11.5, TEXT, anchor="end", font=MONO))
-        out.append(f'<rect x="{bx}" y="{y + 7}" width="{bw}" height="6" rx="3" fill="#21262d"/>')
-        out.append(f'<rect x="{bx}" y="{y + 7}" width="{width:.1f}" height="6" rx="3" fill="{DIFF[d]}">'
-                   f'<animate attributeName="width" values="0;0;{width:.1f}" keyTimes="{grow(.2 + i * .25, 1.2 + i * .25, 2.2)}" '
-                   f'dur="2.2s" fill="freeze"/></rect>')
-
-    # languages
-    lx = 510
-    top_lang = langs[0]["problemsSolved"] if langs else 1
-    max_w = W - 24 - (lx + 80) - 34
-    for i, lang in enumerate(langs):
-        y = 80 + i * 26
-        n = lang["problemsSolved"]
-        width = max(n / top_lang * max_w, 3)
-        first = i == 0
-        out.append(text(lx, y, lang["languageName"], 12, TEXT if first else MUTED, 700 if first else 400, font=MONO))
-        out.append(f'<rect x="{lx + 80}" y="{y - 9}" width="{width:.1f}" height="10" rx="3" fill="{TEAL if first else "#2c6f69"}">'
-                   f'<animate attributeName="width" values="0;0;{width:.1f}" keyTimes="{grow(.3 + i * .15, 1.1 + i * .15, 2.0)}" '
-                   f'dur="2s" fill="freeze"/></rect>')
-        out.append(text(lx + 86 + width, y, n, 11, MUTED, font=MONO))
-
-    # heatmap: last 53 weeks, Sunday-first columns
-    pitch, size, hx, hy = 11.2, 8.6, 24, 222
+    # heat image geometry: the past 53 weeks, Sunday-first columns, cells blurred together
+    hx, hy, cols = 32, 66, 53
+    pitch = 14.0
+    hw, hh = cols * pitch, 7 * pitch
     row_today = (today.weekday() + 1) % 7
-    start = today - dt.timedelta(days=row_today + 52 * 7)
-    q = sorted(v for v in cal.values() if v)
-    cuts = [q[int(len(q) * f)] for f in (.25, .5, .75)] if q else [1, 2, 3]
-    last_month = None
+    start = today - dt.timedelta(days=row_today + (cols - 1) * 7)
+    year = {d: n for d, n in cal.items() if start <= d <= today}
+    peak = max(year.values(), default=0) or 1
+    spots = hottest(year, start)
+
+    hop = len(spots) * 3
+    share = 100 / max(len(spots), 1)
+    css = ("@keyframes develop{from{opacity:0}to{opacity:1}}"
+           ".develop{animation:develop 1.3s ease-out both}.hud{animation:appear .4s 1.1s both}"
+           ".spot{opacity:0}.spot.first{opacity:1}"
+           f"@keyframes hop{{0%,{share - 3:.1f}%{{opacity:1}}{share:.1f}%,100%{{opacity:0}}}}")
+    defs = (f'<filter id="blur" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="{pitch * .42:.1f}"/></filter>'
+            f'<clipPath id="frame"><rect x="{hx}" y="{hy}" width="{hw:.0f}" height="{hh:.0f}" rx="4"/></clipPath>'
+            '<linearGradient id="scale" x1="0" y1="1" x2="0" y2="0">'
+            + "".join(f'<stop offset="{k / 8:.3f}" stop-color="{heat(.12 + .88 * k / 8)}"/>' for k in range(9))
+            + "</linearGradient>")
+    label = (f"LeetCode stats for {USER}: {solved['All']} problems solved ({solved['Easy']} easy, "
+             f"{solved['Medium']} medium, {solved['Hard']} hard), {sum(year.values())} submissions in the past year")
+    out = open_svg(W, H, label, css, defs)
+    out.append(header("LeetCode", USER, f"global rank {m['profile']['ranking']:,}", W))
+
+    # the year as a thermal image
+    out.append(f'<g clip-path="url(#frame)"><rect x="{hx}" y="{hy}" width="{hw:.0f}" height="{hh:.0f}" fill="{COLD}"/>'
+               '<g class="develop" filter="url(#blur)">')
     for i in range((today - start).days + 1):
         d = start + dt.timedelta(days=i)
-        col, row = divmod(i, 7)
-        x, y = hx + col * pitch, hy + row * pitch
-        if row == 0 and d.month != last_month:
-            last_month = d.month
-            if col < 51 and (col > 0 or d.day <= 7):  # skip a partial first month so labels don't collide
-                out.append(text(x, hy - 7, f"{d:%b}", 9.5, MUTED))
-        n = cal.get(d, 0)
-        level = 0 if n == 0 else 1 + sum(n > c for c in cuts)
-        t0 = 0.1 + col * 0.03
-        anim = (f'<animate attributeName="opacity" values="0;0;1" keyTimes="{grow(t0, t0 + .3, 2.2)}" dur="2.2s" fill="freeze"/>'
-                if n else "")
-        stroke = f' stroke="{ORANGE}" stroke-width="1.3"' if d == today else ""
-        out.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}" rx="2" fill="{HEAT[level]}"{stroke}>'
-                   f'<title>{d:%d %b %Y}: {n} submission{"s" if n != 1 else ""}</title>{anim}</rect>')
-    span = 53 * pitch
-    # clip on a wrapper group: a clip on the moving rect itself would move with it
-    out.append(f'<clipPath id="heat"><rect x="{hx}" y="{hy - 3}" width="{span:.0f}" height="{7 * pitch + 3:.0f}"/></clipPath>')
-    out.append(f'<g clip-path="url(#heat)"><rect x="{hx - 36}" y="{hy - 3}" width="36" height="{7 * pitch + 3:.0f}" fill="url(#scan)">'
-               f'<animateTransform attributeName="transform" type="translate" values="0 0;{span + 36:.0f} 0;{span + 36:.0f} 0" '
-               f'keyTimes="0;0.7;1" dur="6s" begin="2.4s" repeatCount="indefinite"/></rect></g>')
+        n = year.get(d, 0)
+        if n:
+            col, row = divmod(i, 7)
+            out.append(f'<rect x="{hx + col * pitch:.1f}" y="{hy + row * pitch:.1f}" width="{pitch}" height="{pitch}" '
+                       f'fill="{heat(.18 + .82 * (n / peak) ** .5)}"/>')
+    out.append("</g></g>")
 
-    # streak panel beside the heatmap
+    # temperature scale beside it: 0 at the bottom, the busiest day at the top
+    sx = hx + hw + 16
+    out.append(f'<rect x="{sx:.0f}" y="{hy}" width="7" height="{hh:.0f}" fill="url(#scale)"/>')
+    out.append(f'<text x="{sx + 15:.0f}" y="{hy + 9}" font-size="13">{peak}</text>')
+    out.append(f'<text x="{sx + 15:.0f}" y="{hy + 25}" font-size="11" class="haze">a day</text>')
+    out.append(f'<text x="{sx + 15:.0f}" y="{hy + hh:.0f}" font-size="13" class="haze">0</text>')
+
+    # month ticks under the image
+    last = None
+    for col in range(cols):
+        d = start + dt.timedelta(days=col * 7)
+        if d.month != last:
+            last = d.month
+            if 0 < col < cols - 2:
+                out.append(f'<text x="{hx + col * pitch:.1f}" y="{hy + hh + 18:.0f}" font-size="11" class="haze">{d:%b}</text>')
+
+    # spot meter: hops between the busiest days, reading out each one
+    out.append('<g class="hud">')
+    for k, d in enumerate(spots):
+        i = (d - start).days
+        col, row = divmod(i, 7)
+        cx, cy = hx + (col + .5) * pitch, hy + (row + .5) * pitch
+        anim = f' style="animation:hop {hop}s {k * 3}s infinite"' if len(spots) > 1 else ""
+        arms = "".join(f'<line x1="{cx + dx * 4:.1f}" y1="{cy + dy * 4:.1f}" x2="{cx + dx * 11:.1f}" y2="{cy + dy * 11:.1f}"/>'
+                       for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
+        right = cx < hx + hw - 150
+        tx, anchor = (cx + 16, "start") if right else (cx - 16, "end")
+        n = year[d]
+        out.append(f'<g class="spot{" first" if k == 0 else ""}"{anim}>'
+                   f'<g stroke="{NIGHT}" stroke-width="3.5" stroke-linecap="round" opacity=".7">{arms}</g>'
+                   f'<g stroke="{INK}" stroke-width="1.5" stroke-linecap="round">{arms}</g>'
+                   f'<text x="{tx:.1f}" y="{cy + 5:.1f}" font-size="15" font-weight="600" text-anchor="{anchor}" '
+                   f'stroke="{NIGHT}" stroke-width="3" stroke-opacity=".75" paint-order="stroke">{n}'
+                   f'<tspan dx="5" font-size="12" font-weight="400">submission{"s" if n != 1 else ""} on {d.day} {d:%b}</tspan></text></g>')
+    out.append("</g>")
+
+    # solved, split by difficulty
+    by = 232
+    out.append(f'<text x="32" y="{by}" font-size="19">{figure(solved["All"], "solved")}'
+               f'<tspan dx="6" class="haze">of {totals["All"]:,} problems</tspan></text>')
+    bw, x = 456.0, 32.0
+    legend = []
+    for i, diff in enumerate(("Easy", "Medium", "Hard")):
+        w = solved[diff] / max(solved["All"], 1) * bw
+        colour = heat(DIFF_HEAT[diff])
+        out.append(f'<rect x="{x:.1f}" y="{by + 16}" width="{max(w - 2, 1):.1f}" height="8" fill="{colour}"/>')
+        legend.append(f'<tspan dx="{0 if i == 0 else 20}" fill="{colour}" font-weight="600">{diff}</tspan>'
+                      f'<tspan dx="5">{solved[diff]}</tspan>')
+        x += w
+    out.append(f'<text x="32" y="{by + 48}" font-size="14">{"".join(legend)}</text>')
+
+    # practice habits, right column
     current, day = 0, today if cal.get(today) else today - dt.timedelta(days=1)
     while cal.get(day):
         current += 1
         day -= dt.timedelta(days=1)
-    sx = hx + span + 30
-    out.append(text(sx, 252, current, 30, TEAL, 700, font=MONO))
-    out.append(text(sx + len(str(current)) * 18 + 8, 252, f"day streak", 12.5, TEXT))
-    out.append(text(sx, 274, f"best {m['userCalendar']['streak']} · {m['userCalendar']['totalActiveDays']} active days", 11.5, MUTED, font=MONO))
-    out.append(text(sx, 292, f"{sum(cal.values()):,} submissions / yr", 11.5, MUTED, font=MONO))
+    best, active = m["userCalendar"]["streak"], m["userCalendar"]["totalActiveDays"]
+    lang_line = ", ".join(f"{l['languageName'].replace('Python3', 'Python')} {l['problemsSolved']}" for l in langs[:3])
+    rx = 540
+
+    def line(y: int, *parts: tuple[str, bool]) -> str:
+        spans = "".join(f'<tspan{"" if strong else " class=\"haze\""}>{escape(t)}</tspan>' for t, strong in parts)
+        return f'<text x="{rx}" y="{y}" font-size="14">{spans}</text>'
+
+    streak = (("Current streak ", False), (f"{current} day{'s' if current != 1 else ''}", True), (", best ", False), (f"{best}", True)) \
+        if current else (("Best streak ", False), (f"{best} days", True))
+    out.append(line(by - 6, *streak))
+    out.append(line(by + 20, (f"{active}", True), (" active days, ", False), (f"{sum(year.values()):,}", True), (" submissions", False)))
+    out.append(line(by + 46, ("Solved in ", False), (lang_line, True)))
     out.append("</svg>")
-    return "\n".join(out)
+    return "\n".join(l for l in out if l)
 
 
 def main() -> None:

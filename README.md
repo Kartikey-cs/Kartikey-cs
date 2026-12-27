@@ -104,11 +104,11 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
 ## Stats
 
 <p align="center">
-  <a href="https://github.com/Kartikey-cs?tab=repositories"><img src="assets/github.svg" width="100%" alt="GitHub stats for Kartikey-cs: commits this year, pull requests, stars, repositories and languages"/></a>
+  <a href="https://github.com/Kartikey-cs?tab=repositories"><img src="assets/github.svg" width="100%" alt="GitHub stats for Kartikey-cs: commits in the past year, pull requests, repositories, stars and share of code by language"/></a>
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/kartikey_cs/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode stats for kartikey_cs: problems solved by difficulty, languages and a year of activity"/></a>
+  <a href="https://leetcode.com/u/kartikey_cs/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode stats for kartikey_cs: a heat image of the past year of submissions, problems solved by difficulty, streak and languages"/></a>
 </p>
 
 <p align="center">

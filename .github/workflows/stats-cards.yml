@@ -7,7 +7,7 @@ on:
   workflow_dispatch:       # run manually from the Actions tab
   push:
     branches: [main]
-    paths: [scripts/gen_github.py, scripts/gen_leetcode.py, scripts/gen_oss.py]
+    paths: [scripts/cardstyle.py, scripts/gen_github.py, scripts/gen_leetcode.py, scripts/gen_oss.py]
 
 permissions:
   contents: write
