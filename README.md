@@ -16,6 +16,18 @@
 
 ---
 
+## Open source
+
+Aiming to contribute to open source regularly.
+
+<!-- OSS:START -->
+**2 merged pull requests** so far:
+
+- **[raysan5/raylib](https://github.com/raysan5/raylib)** ★36k
+  - [#6253](https://github.com/raysan5/raylib/pull/6253) \[rcore\]\[GLFW\] Fix window size not restored when leaving borderless · _merged Oct 2026_
+  - [#6224](https://github.com/raysan5/raylib/pull/6224) \[rtextures\] Fix ImageDrawImageEx() blending on transparent destinations · _merged Oct 2026_
+<!-- OSS:END -->
+
 ## About me
 
 ```python
@@ -44,13 +56,25 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
   <img src="https://img.shields.io/badge/test%20rows-143k-2c5364?style=for-the-badge" alt="143k test rows"/>
 </p>
 
+<details>
+<summary><b>Pipeline</b>: from raw logs to a prediction</summary>
+<br/>
+
 <p align="center">
   <a href="https://github.com/Kartikey-cs/ai-ml-pbl/blob/main/preprocess.py"><img src="assets/ml-pipeline.svg" width="100%" alt="Animated pipeline: GreenHub logs, session chunks, rolling features, label (temperature above 40 °C), leak guard (drop temperature), split and rebalance, six models with Optuna, inference"/></a>
 </p>
 
+</details>
+
+<details>
+<summary><b>Which model wins</b>: F1 before and after tuning</summary>
+<br/>
+
 <p align="center">
   <a href="https://github.com/Kartikey-cs/ai-ml-pbl/blob/main/model_selection.py"><img src="assets/ml-leaderboard.svg" width="100%" alt="F1 per model before and after Optuna tuning: XGBoost best at 0.804"/></a>
 </p>
+
+</details>
 
 <details>
 <summary><b>More results</b>: confusion matrix, feature selection, full table</summary>
@@ -76,18 +100,6 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
 <!-- ML:TABLE:END -->
 
 </details>
-
-## Open source
-
-Aiming to contribute to open source regularly.
-
-<!-- OSS:START -->
-**2 merged pull requests** so far:
-
-- **[raysan5/raylib](https://github.com/raysan5/raylib)** ★36k
-  - [#6253](https://github.com/raysan5/raylib/pull/6253) \[rcore\]\[GLFW\] Fix window size not restored when leaving borderless · _merged Oct 2026_
-  - [#6224](https://github.com/raysan5/raylib/pull/6224) \[rtextures\] Fix ImageDrawImageEx() blending on transparent destinations · _merged Oct 2026_
-<!-- OSS:END -->
 
 ## Stats
 
