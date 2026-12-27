@@ -1,4 +1,4 @@
-# Rebuilds the GitHub and LeetCode cards (assets/github.svg, assets/leetcode.svg) once a day.
+# Once a day: rebuilds the GitHub and LeetCode cards and refreshes the open-source list in README.md.
 name: Refresh stats cards
 
 on:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:       # run manually from the Actions tab
   push:
     branches: [main]
-    paths: [scripts/gen_github.py, scripts/gen_leetcode.py]
+    paths: [scripts/gen_github.py, scripts/gen_leetcode.py, scripts/gen_oss.py]
 
 permissions:
   contents: write
@@ -34,12 +34,13 @@ jobs:
         run: |
           python scripts/gen_github.py
           python scripts/gen_leetcode.py
+          python scripts/gen_oss.py
 
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github.svg assets/leetcode.svg
+          git add assets/github.svg assets/leetcode.svg README.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "stats: refresh cards"
           git pull --rebase

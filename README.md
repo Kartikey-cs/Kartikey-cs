@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Kartikey-cs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=Python+%E2%80%94+ML+pipelines+on+real+telemetry;XGBoost+flags+92%25+of+overheating+readings;Boosting+models%2C+tuned+with+Optuna" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=Python+%E2%80%94+ML+pipelines+on+real+telemetry;XGBoost+flags+92%25+of+overheating+readings;Open+source%3A+merged+fixes+in+raylib" alt="Typing intro"/>
   </a>
 </p>
 
@@ -21,6 +21,7 @@
 ```python
 kartikey = {
     "into":   ["machine learning", "data pipelines"],
+    "goal":   "contribute to open source, regularly",
     "status": "Building things, hopefully 🤞",
 }
 ```
@@ -75,6 +76,18 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
 <!-- ML:TABLE:END -->
 
 </details>
+
+## Open source
+
+Aiming to contribute to open source regularly.
+
+<!-- OSS:START -->
+**2 merged pull requests** so far:
+
+- **[raysan5/raylib](https://github.com/raysan5/raylib)** ★36k
+  - [#6253](https://github.com/raysan5/raylib/pull/6253) \[rcore\]\[GLFW\] Fix window size not restored when leaving borderless · _merged Oct 2026_
+  - [#6224](https://github.com/raysan5/raylib/pull/6224) \[rtextures\] Fix ImageDrawImageEx() blending on transparent destinations · _merged Oct 2026_
+<!-- OSS:END -->
 
 ## Stats
 
