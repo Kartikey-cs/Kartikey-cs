@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" role="img" aria-label="How Dwell works: Windows tells the tracker which app is in front, the tracker saves it to dwell.db, and the viewer reads it. The browser extension sends only the site's host name to a helper that writes it to the same file. Everything stays on the computer: 0 bytes are sent to the internet."><title>How Dwell works: Windows tells the tracker which app is in front, the tracker saves it to dwell.db, and the viewer reads it. The browser extension sends only the site's host name to a helper that writes it to the same file. Everything stays on the computer: 0 bytes are sent to the internet.</title>
+<rect x="1" y="1" width="878" height="390" rx="12" fill="#564230" stroke="#806A4C" stroke-width="2"/>
+<text x="24" y="34" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F0A35E">How Dwell works</text>
+<text x="24" y="53" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#E0CEA6">follow the dots · amber = apps, pale = websites · nothing crosses the dashed line</text>
+<rect x="20" y="74" width="688" height="266" rx="12" fill="none" stroke="#B8A27F" stroke-width="1.5" stroke-dasharray="6 6"/><text x="34" y="94" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#B8A27F">your computer</text>
+<rect x="728" y="74" width="132" height="266" rx="12" fill="#624C37" opacity=".45"/><text x="794.0" y="94" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#B8A27F">the internet</text><text x="794.0" y="221.0" text-anchor="middle" font-family="Bahnschrift, 'Roboto Condensed', 'Arial Narrow', sans-serif" font-size="64" font-weight="300" fill="#FBF3D0">0</text><text x="794.0" y="247.0" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#E0CEA6">bytes sent</text><text x="794.0" y="265.0" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#B8A27F">no networking code at all</text>
+<path d="M109 192 L279 192 L449 192 L619 192" stroke="#806A4C" stroke-width="2" fill="none" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" values="20;0" dur="1s" repeatCount="indefinite"/></path>
+<path d="M109 238 L279 238 L449 238 L449 192" stroke="#806A4C" stroke-width="2" fill="none" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" values="20;0" dur="1s" repeatCount="indefinite"/></path>
+<rect x="34" y="108" width="150" height="84" rx="10" fill="#624C37" stroke="#806A4C" stroke-width="2"><animate attributeName="stroke" values="#806A4C;#806A4C;#F0A35E;#806A4C;#806A4C" keyTimes="0.0000;0.0000;0.0100;0.1200;1.0000" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="48" y="135" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FBF3D0">Windows</text>
+<text x="48" y="160" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">the app in front changes,</text>
+<text x="48" y="177" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">you lock it, or it sleeps</text>
+<rect x="204" y="108" width="150" height="84" rx="10" fill="#624C37" stroke="#806A4C" stroke-width="2"><animate attributeName="stroke" values="#806A4C;#806A4C;#F0A35E;#806A4C;#806A4C" keyTimes="0.0000;0.2371;0.2481;0.3581;1.0000" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="218" y="135" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FBF3D0">Dwell-Tracker</text>
+<text x="218" y="160" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">app name, start and end;</text>
+<text x="218" y="177" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">saves once a minute</text>
+<rect x="374" y="108" width="150" height="84" rx="10" fill="#624C37" stroke="#F0A35E" stroke-width="2"></rect>
+<text x="388" y="135" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FBF3D0">dwell.db</text>
+<text x="388" y="160" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">one SQLite file</text>
+<text x="388" y="177" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">in your user folder</text>
+<rect x="544" y="108" width="150" height="84" rx="10" fill="#624C37" stroke="#806A4C" stroke-width="2"><animate attributeName="stroke" values="#806A4C;#806A4C;#F0A35E;#806A4C;#806A4C" keyTimes="0.0000;0.7133;0.7243;0.8343;1.0000" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="558" y="135" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FBF3D0">Viewer</text>
+<text x="558" y="160" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">day, week, year,</text>
+<text x="558" y="177" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">or any range of days</text>
+<rect x="34" y="238" width="150" height="84" rx="10" fill="#624C37" stroke="#806A4C" stroke-width="2"><animate attributeName="stroke" values="#806A4C;#806A4C;#F0A35E;#806A4C;#806A4C" keyTimes="0.0000;0.4990;0.5100;0.6200;1.0000" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="48" y="265" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FBF3D0">Browser tab</text>
+<text x="48" y="290" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">only the active tab of</text>
+<text x="48" y="307" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">the window in front</text>
+<rect x="204" y="238" width="150" height="84" rx="10" fill="#624C37" stroke="#806A4C" stroke-width="2"><animate attributeName="stroke" values="#806A4C;#806A4C;#F0A35E;#806A4C;#806A4C" keyTimes="0.0000;0.8136;0.8246;0.9346;1.0000" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="218" y="265" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FBF3D0">Extension</text>
+<text x="218" y="290" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">sends the host name</text>
+<text x="218" y="307" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">only, like youtube.com</text>
+<rect x="374" y="238" width="150" height="84" rx="10" fill="#624C37" stroke="#806A4C" stroke-width="2"><animate attributeName="stroke" values="#806A4C;#806A4C;#F0A35E;#806A4C;#806A4C" keyTimes="0.0000;0.1282;0.1392;0.2492;1.0000" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="388" y="265" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FBF3D0">Site helper</text>
+<text x="388" y="290" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">writes the site</text>
+<text x="388" y="307" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#E0CEA6">beside the app's time</text>
+<text x="544" y="256" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FBF3D0">Never recorded:</text>
+<text x="544" y="273" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#E0CEA6">window titles, keystrokes,</text>
+<text x="544" y="290" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#E0CEA6">screenshots, full addresses,</text>
+<text x="544" y="307" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#E0CEA6">incognito windows</text>
+<circle r="6" fill="#F0A35E" stroke="#564230" stroke-width="2"><animateMotion path="M109 192 L279 192 L449 192 L619 192" dur="7.0s" begin="0s" repeatCount="indefinite" keyPoints="0.0000;0.3333;0.6667;1.0000;1.0000" keyTimes="0.0000;0.2381;0.4762;0.7143;1.0000" calcMode="linear"/></circle>
+<circle r="6" fill="#E3C98F" stroke="#564230" stroke-width="2"><animateMotion path="M109 238 L279 238 L449 238 L449 192" dur="7.0s" begin="3.5s" repeatCount="indefinite" keyPoints="0.0000;0.4404;0.8808;1.0000;1.0000" keyTimes="0.0000;0.3146;0.6292;0.7143;1.0000" calcMode="linear"/></circle>
+<text x="24" y="372" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#B8A27F">measured on a running copy: 0.28 s of CPU in 43 minutes, 2.1 MB of private memory</text>
+</svg>

@@ -4,12 +4,13 @@
 
 <p align="center">
   <a href="https://github.com/Kartikey-cs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=Python+%E2%80%94+ML+pipelines+on+real+telemetry;XGBoost+flags+92%25+of+overheating+readings;Open+source%3A+merged+fixes+in+raylib" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=Python+%E2%80%94+ML+pipelines+on+real+telemetry;C%2B%2B+%E2%80%94+Dwell%2C+screen+time+that+never+leaves+your+PC;XGBoost+flags+92%25+of+overheating+readings;Open+source%3A+merged+fixes+in+raylib" alt="Typing intro"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Kartikey-cs/ai-ml-pbl"><img src="https://img.shields.io/badge/Overheating%20ML-explore-F59E0B?style=for-the-badge&logo=python&logoColor=white" alt="Overheating classifier"/></a>
+  <a href="https://github.com/Kartikey-cs/dwell"><img src="https://img.shields.io/badge/Dwell-explore-C05800?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Dwell screen-time tracker"/></a>
   <a href="https://github.com/Kartikey-cs?tab=repositories"><img src="https://img.shields.io/badge/Repos-browse-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
   <img src="https://komarev.com/ghpvc/?username=Kartikey-cs&style=for-the-badge&color=203a43&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
@@ -40,10 +41,44 @@ kartikey = {
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,sklearn,git,github,vscode,linux&perline=8" alt="C, C++, Python, scikit-learn, Git, GitHub, VS Code, Linux"/>
-  <br/><sub>also: pandas · XGBoost · LightGBM · CatBoost · Optuna · Jupyter · raylib · Make</sub>
+  <br/><sub>also: pandas · XGBoost · LightGBM · CatBoost · Optuna · Jupyter · raylib · Make · Win32 · Direct2D · SQLite · CMake</sub>
 </p>
 
 ## Projects
+
+### Dwell &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/dwell) &nbsp;·&nbsp; [download](https://github.com/Kartikey-cs/dwell/releases/latest)
+
+A screen-time tracker for Windows that never leaves your computer. It records which app is in front, and with its browser extension which website, then shows your day, week, year or any range of days on one page, in a warm brown editorial theme with a darker dusk mode. Daily limits, CSV export, and setup in one double-click. Written in C++ on Win32, Direct2D and SQLite, with no frameworks.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CPU%20in%2043%20min-0.28%20s-4FD1C5?style=for-the-badge" alt="0.28 seconds of CPU in 43 minutes of tracking"/>
+  <img src="https://img.shields.io/badge/tracker%20memory-2.1%20MB-4FD1C5?style=for-the-badge" alt="2.1 MB of private memory"/>
+  <img src="https://img.shields.io/badge/network%20calls-0-4FD1C5?style=for-the-badge" alt="No network calls"/>
+  <img src="https://img.shields.io/badge/download-1.4%20MB-2c5364?style=for-the-badge" alt="1.4 MB download"/>
+</p>
+
+<details>
+<summary><b>How it works</b>: from the app in front to your week</summary>
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Kartikey-cs/dwell#how-it-fits-together"><img src="assets/dwell-flow.svg" width="100%" alt="Animated diagram: Windows tells Dwell-Tracker which app is in front, the tracker saves it to dwell.db, and the viewer reads it. The browser extension sends only the host name to a helper that writes it to the same file. Nothing is sent to the internet."/></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>What it records</b>, and what it never does</summary>
+<br/>
+
+- **Records:** the program in front (`chrome.exe`) with its start and end time, and with the extension, the host name of the active tab (`youtube.com`).
+- **Never records:** window titles, keystrokes, screenshots, full web addresses, page content, or incognito windows.
+- **Never sends:** there is no networking code. Your time stays in one SQLite file in your user folder.
+- **Check it yourself:** what gets recorded is decided in [`tracker.cpp`](https://github.com/Kartikey-cs/dwell/blob/main/tracker.cpp), [`background.js`](https://github.com/Kartikey-cs/dwell/blob/main/extension/background.js) and [`web.cpp`](https://github.com/Kartikey-cs/dwell/blob/main/web.cpp), each a few hundred lines.
+
+<sub>Footprint measured on a running copy of Dwell 1.0.0. The card is drawn by [`scripts/gen_dwell.py`](scripts/gen_dwell.py).</sub>
+
+</details>
 
 ### Smartphone Overheating Classifier &nbsp;·&nbsp; [repo](https://github.com/Kartikey-cs/ai-ml-pbl)
 
