@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Kartikey-cs">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=Python+%E2%80%94+ML+pipelines+on+real+telemetry;C%2B%2B+%E2%80%94+Dwell%2C+screen+time+that+never+leaves+your+PC;XGBoost+flags+92%25+of+overheating+readings;Open+source%3A+merged+fixes+in+raylib" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=4FD1C5&center=true&vCenter=true&width=620&lines=C%2B%2B+%E2%80%94+Dwell%2C+screen+time+that+never+leaves+your+PC;Tracks+the+app+in+front%2C+never+your+keystrokes;0.28+s+of+CPU+in+43+minutes+of+tracking;No+network+code%2C+no+account%2C+no+cloud;Set+up+with+one+double-click" alt="Typing intro"/>
   </a>
 </p>
 
