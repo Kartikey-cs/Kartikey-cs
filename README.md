@@ -108,10 +108,6 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/kartikey_cs/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode stats for kartikey_cs: a heat image of the past year of submissions, problems solved by difficulty, streak and languages"/></a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kartikey-cs/Kartikey-cs/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kartikey-cs/Kartikey-cs/output/github-snake.svg"/>
@@ -123,7 +119,6 @@ Predicts phone overheating from everyday telemetry (memory, battery, screen, Wi-
 
 <p>
   <a href="https://github.com/Kartikey-cs"><img src="https://img.shields.io/badge/GitHub-Kartikey--cs-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="https://leetcode.com/u/kartikey_cs/"><img src="https://img.shields.io/badge/LeetCode-kartikey__cs-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <!-- Add more once you want them public, e.g.:
   <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   -->

@@ -1,14 +1,13 @@
-"""Shared look for the stats cards: a thermal-camera palette and an instrument typeface.
+"""Look of the stats card: a thermal-camera palette and an instrument typeface.
 
-The profile's main project spots phones overheating, so the cards read like a
-thermal imager pointed at the year: activity is heat, on the "inferno" ramp.
+The profile's main project spots phones overheating, so the card reads like a
+thermal imager pointed at the year: the biggest language runs hottest, on the "inferno" ramp.
 """
 from __future__ import annotations
 
 from xml.sax.saxutils import escape
 
 NIGHT = "#140c2c"   # card background
-COLD = "#1f0f48"    # zero activity in a heat image
 INK = "#f3eefa"     # primary text
 HAZE = "#9d92bd"    # secondary text
 RULE = "#3b2d63"    # ticks, empty tracks
@@ -36,7 +35,6 @@ def open_svg(w: int, h: int, label: str, extra_css: str = "", defs: str = "") ->
     every element's resting style is its final state, so a viewer without animation sees the full card."""
     css = (f"text{{font-family:{FONT};fill:{INK}}}"
            f".haze{{fill:{HAZE}}}.hot{{fill:{HOT}}}.num{{font-weight:300}}"
-           "@keyframes appear{from{opacity:0}to{opacity:1}}"
            + extra_css +
            "@media (prefers-reduced-motion:reduce){*{animation:none!important}}")
     return [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
