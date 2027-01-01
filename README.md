@@ -24,7 +24,6 @@ Aiming to contribute to open source regularly.
 **2 merged pull requests** so far:
 
 - **[raysan5/raylib](https://github.com/raysan5/raylib)** ★36k
-  - [#6554](https://github.com/raysan5/raylib/pull/6554) \[rtextures\] Fix ImageColorReplace() losing alpha again (#5009) · _open, in review_
   - [#6253](https://github.com/raysan5/raylib/pull/6253) \[rcore\]\[GLFW\] Fix window size not restored when leaving borderless · _merged Oct 2026_
   - [#6224](https://github.com/raysan5/raylib/pull/6224) \[rtextures\] Fix ImageDrawImageEx() blending on transparent destinations · _merged Oct 2026_
 <!-- OSS:END -->
